@@ -1,0 +1,608 @@
+{
+ "HIN-KD-0001": {
+  "answer": 2,
+  "answerText": "रसायण",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0002": {
+  "answer": 0,
+  "answerText": "संवत् 1050 से 1375",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0003": {
+  "answer": 3,
+  "answerText": "मिश्रबन्धु",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0004": {
+  "answer": 1,
+  "answerText": "हजारीप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0005": {
+  "answer": 1,
+  "answerText": "वर्णरत्नाकर — दामोदर पंडित",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0006": {
+  "answer": 3,
+  "answerText": "पहेली",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0007": {
+  "answer": 0,
+  "answerText": "मुकरी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0008": {
+  "answer": 2,
+  "answerText": "अमीर खुसरो",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0009": {
+  "answer": 2,
+  "answerText": "तूती-ए-हिन्द",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0010": {
+  "answer": 0,
+  "answerText": "प्रवासी पति के लिए विरहिणी का पथिक के हाथ भेजा सन्देश",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0011": {
+  "answer": 3,
+  "answerText": "आल्हा (वीर) छन्द",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0012": {
+  "answer": 1,
+  "answerText": "कनवज्ज समय",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0013": {
+  "answer": 1,
+  "answerText": "हेमचन्द्र",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0014": {
+  "answer": 3,
+  "answerText": "लखिमा देवी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0015": {
+  "answer": 0,
+  "answerText": "हरप्रसाद शास्त्री",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0016": {
+  "answer": 2,
+  "answerText": "हिन्दवी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0017": {
+  "answer": 2,
+  "answerText": "नीरू और नीमा",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0018": {
+  "answer": 0,
+  "answerText": "कमाल",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0019": {
+  "answer": 3,
+  "answerText": "श्यामसुन्दर दास",
+  "confidence": "low",
+  "note": "श्यामसुन्दर दास ने 'पंचमेल खिचड़ी' कहा; द्विवेदी/शुक्ल के अन्य अभिमत भी चलते हैं"
+ },
+ "HIN-KD-0020": {
+  "answer": 1,
+  "answerText": "अजान आदि मुसलमानों के बाह्य आचार पर",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0021": {
+  "answer": 1,
+  "answerText": "दादूदयाल",
+  "confidence": "low",
+  "note": "दादूदयाल को 'राजस्थान का कबीर' कहा जाता है; सन्त पीपा आदि भी प्रसंगवश"
+ },
+ "HIN-KD-0022": {
+  "answer": 3,
+  "answerText": "मलूकदास",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0023": {
+  "answer": 0,
+  "answerText": "साक्षी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0024": {
+  "answer": 2,
+  "answerText": "संवत् 1375 से 1700",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0025": {
+  "answer": 2,
+  "answerText": "मरदाना",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0026": {
+  "answer": 0,
+  "answerText": "गुरु अंगद",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0027": {
+  "answer": 3,
+  "answerText": "परशुराम चतुर्वेदी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0028": {
+  "answer": 1,
+  "answerText": "गुरु को",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0029": {
+  "answer": 1,
+  "answerText": "साधु की जाति नहीं, उसके ज्ञान का महत्त्व",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0030": {
+  "answer": 3,
+  "answerText": "मानव-शरीर का",
+  "confidence": "low",
+  "note": "चदरिया = शरीर (मानी गई व्याख्या); आत्मा/माया की व्याख्या भी मिलती है"
+ },
+ "HIN-KD-0031": {
+  "answer": 0,
+  "answerText": "विट्ठल (विठोबा)",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0032": {
+  "answer": 2,
+  "answerText": "सहज प्रकाश — दयाबाई",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0033": {
+  "answer": 2,
+  "answerText": "निर्गुण-निराकार ब्रह्म, दशरथपुत्र अवतार नहीं",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0034": {
+  "answer": 0,
+  "answerText": "चित्ररेखा",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0035": {
+  "answer": 1,
+  "answerText": "देवपाल",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0036": {
+  "answer": 1,
+  "answerText": "चम्पावती",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0037": {
+  "answer": 3,
+  "answerText": "चित्रसेन",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0038": {
+  "answer": 0,
+  "answerText": "वासुदेवशरण अग्रवाल",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0039": {
+  "answer": 2,
+  "answerText": "विजयदेव नारायण साही",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0040": {
+  "answer": 2,
+  "answerText": "1613 ई.",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0041": {
+  "answer": 0,
+  "answerText": "पुहकर",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0042": {
+  "answer": 3,
+  "answerText": "नागमती",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0043": {
+  "answer": 1,
+  "answerText": "एक आँख का दृष्टिहीन होना",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0044": {
+  "answer": 1,
+  "answerText": "आषाढ़",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0045": {
+  "answer": 3,
+  "answerText": "डलमऊ (रायबरेली)",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0046": {
+  "answer": 0,
+  "answerText": "दर्पण में उसका प्रतिबिम्ब दिखाकर",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0047": {
+  "answer": 2,
+  "answerText": "ईश्वर के प्रति अलौकिक प्रेम",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0048": {
+  "answer": 2,
+  "answerText": "पद्मावत",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0049": {
+  "answer": 0,
+  "answerText": "श्रीलंका",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0050": {
+  "answer": 3,
+  "answerText": "चन्दायन, मृगावती, पद्मावत, मधुमालती",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0051": {
+  "answer": 1,
+  "answerText": "ख्वाजा मुईनुद्दीन चिश्ती",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0052": {
+  "answer": 1,
+  "answerText": "रत्नावली",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0053": {
+  "answer": 3,
+  "answerText": "बालकाण्ड",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0054": {
+  "answer": 0,
+  "answerText": "त्रिजटा",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0055": {
+  "answer": 2,
+  "answerText": "उत्तरकाण्ड",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0056": {
+  "answer": 2,
+  "answerText": "अरण्यकाण्ड",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0057": {
+  "answer": 0,
+  "answerText": "रामराज्य की",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0058": {
+  "answer": 3,
+  "answerText": "अनसूया ने सीता को",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0059": {
+  "answer": 1,
+  "answerText": "विनयपत्रिका",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0060": {
+  "answer": 1,
+  "answerText": "कलियुग में आजीविका के संकट और बेरोजगारी का",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0061": {
+  "answer": 3,
+  "answerText": "सोहर",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0062": {
+  "answer": 0,
+  "answerText": "प्रवीणराय",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0063": {
+  "answer": 2,
+  "answerText": "वैष्णवमताब्जभास्कर",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0064": {
+  "answer": 2,
+  "answerText": "'तुलसीदास' (लम्बी कविता) — जयशंकर प्रसाद",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0065": {
+  "answer": 0,
+  "answerText": "बालकाण्ड",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0066": {
+  "answer": 3,
+  "answerText": "लंकाकाण्ड",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0067": {
+  "answer": 1,
+  "answerText": "ध्यानमंजरी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0068": {
+  "answer": 1,
+  "answerText": "पंचगंगा घाट",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0069": {
+  "answer": 0,
+  "answerText": "1532 ई. (संवत् 1589)",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0070": {
+  "answer": 2,
+  "answerText": "पारसौली (गोवर्धन के निकट)",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0071": {
+  "answer": 2,
+  "answerText": "केशवदास",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0072": {
+  "answer": 0,
+  "answerText": "कुड़की (मेड़ता, राजस्थान)",
+  "confidence": "low",
+  "note": "कुड़की (मेड़ता) प्रचलित; चौकड़ी मत भी"
+ },
+ "HIN-KD-0073": {
+  "answer": 3,
+  "answerText": "सैयद इब्राहिम",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0074": {
+  "answer": 1,
+  "answerText": "रसखान",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0075": {
+  "answer": 1,
+  "answerText": "अणुभाष्य",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0076": {
+  "answer": 3,
+  "answerText": "चम्पारण्य (वर्तमान छत्तीसगढ़)",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0077": {
+  "answer": 0,
+  "answerText": "नाथद्वारा (राजस्थान)",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0078": {
+  "answer": 2,
+  "answerText": "गोकुलनाथ",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0079": {
+  "answer": 2,
+  "answerText": "निमाई (विश्वम्भर)",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0080": {
+  "answer": 0,
+  "answerText": "शृंगाररसमण्डन",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0081": {
+  "answer": 3,
+  "answerText": "रोला",
+  "confidence": "low",
+  "note": "रासपंचाध्यायी रोला छन्द में (प्रचलित मत)"
+ },
+ "HIN-KD-0082": {
+  "answer": 1,
+  "answerText": "वल्लभाचार्य — दशश्लोकी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0083": {
+  "answer": 1,
+  "answerText": "रूपमंजरी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0084": {
+  "answer": 3,
+  "answerText": "भगवान का अनुग्रह (पोषण)",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0085": {
+  "answer": 0,
+  "answerText": "द्वारका",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0086": {
+  "answer": 2,
+  "answerText": "भूषण",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0087": {
+  "answer": 2,
+  "answerText": "काव्यविवेक",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0088": {
+  "answer": 0,
+  "answerText": "मतिराम",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0089": {
+  "answer": 3,
+  "answerText": "लल्लूलाल",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0090": {
+  "answer": 1,
+  "answerText": "बिहारी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0091": {
+  "answer": 1,
+  "answerText": "सुजान",
+  "confidence": "low",
+  "note": "छत्रसाल (परम्परा); शिवाजी भी कथाओं में आते हैं - विवादित"
+ },
+ "HIN-KD-0092": {
+  "answer": 3,
+  "answerText": "छत्रसाल",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0093": {
+  "answer": 0,
+  "answerText": "भूषण",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0094": {
+  "answer": 2,
+  "answerText": "गंगालहरी",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0095": {
+  "answer": 2,
+  "answerText": "छन्दार्णव",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0096": {
+  "answer": 0,
+  "answerText": "वसन्त",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0097": {
+  "answer": 3,
+  "answerText": "सुभान",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0098": {
+  "answer": 1,
+  "answerText": "शेख",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0099": {
+  "answer": 1,
+  "answerText": "सुजानचरित — भूषण",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0100": {
+  "answer": 3,
+  "answerText": "देवदत्त",
+  "confidence": "high",
+  "note": "standard knowledge"
+ },
+ "HIN-KD-0101": {
+  "answer": 0,
+  "answerText": "चित्रकूट के सोलंकी राजा रुद्र",
+  "confidence": "low",
+  "note": "शुक्ल: चित्रकूट के सोलंकी राजा रुद्र ने उपाधि दी; शिवाजी/छत्रसाल का मत भी प्रचलित"
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "HIN-SB-0001": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0002": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0003": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0004": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0005": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0006": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0007": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0008": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0009": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "matyai and mataye both valid"
+ },
+ "HIN-SB-0010": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0011": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0012": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0013": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0014": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0015": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0016": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0017": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0018": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0019": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "ramani not a masc form; ramanam valid"
+ },
+ "HIN-SB-0020": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0021": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0022": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0023": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0024": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "kutadi: no guna -> likhishyati; lekhishyati also seen in books"
+ },
+ "HIN-SB-0025": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0026": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0027": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0028": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0029": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0030": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0031": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0032": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0033": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0034": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0035": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0036": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0037": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0038": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0039": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0040": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0041": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0042": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0043": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0044": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0045": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "atmanah = dvitiya bahu, panchami/shashthi eka"
+ },
+ "HIN-SB-0046": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0047": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0048": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0049": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0050": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0051": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0052": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0053": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0054": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0055": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0056": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0057": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0058": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0059": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0060": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0061": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0062": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0063": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0064": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0065": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0066": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0067": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0068": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0069": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0070": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "gam is set in lrt: gamishyatha"
+ },
+ "HIN-SB-0071": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0072": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0073": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0074": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0075": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0076": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0077": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0078": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0079": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0080": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "atishthata = lang madhyama bahu; sthishyati not a form"
+ },
+ "HIN-SB-0081": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0082": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0083": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0084": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0085": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0086": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0087": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0088": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "pathet (vidhiling) chosen for 'chahiye'; pathatu also defensible"
+ },
+ "HIN-SB-0089": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0090": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0091": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0092": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0093": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0094": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0095": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0096": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0097": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0098": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0099": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "paradigm checked"
+ },
+ "HIN-SB-0100": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "paradigm checked"
+ }
+}

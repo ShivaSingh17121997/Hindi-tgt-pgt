@@ -1,0 +1,590 @@
+{
+ "HIN-GD-0001": {
+  "answer": 2,
+  "answerText": "रामधारी सिंह 'दिनकर'",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0002": {
+  "answer": 0,
+  "answerText": "सरदार पूर्णसिंह",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0003": {
+  "answer": 3,
+  "answerText": "विद्यानिवास मिश्र",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0004": {
+  "answer": 1,
+  "answerText": "कुबेरनाथ राय",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0005": {
+  "answer": 0,
+  "answerText": "हरिशंकर परसाई",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0006": {
+  "answer": 3,
+  "answerText": "विचार और वितर्क — रामचन्द्र शुक्ल",
+  "confidence": "high",
+  "note": "'विचार और वितर्क' is by Hazariprasad Dwivedi, not Shukla"
+ },
+ "HIN-GD-0007": {
+  "answer": 3,
+  "answerText": "आचार्य रामचन्द्र शुक्ल",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0008": {
+  "answer": 1,
+  "answerText": "स्कन्दगुप्त",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0009": {
+  "answer": 2,
+  "answerText": "आषाढ़ का एक दिन",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0010": {
+  "answer": 3,
+  "answerText": "लक्ष्मीनारायण मिश्र",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0011": {
+  "answer": 1,
+  "answerText": "भुवनेश्वर",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0012": {
+  "answer": 2,
+  "answerText": "रामकुमार वर्मा",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0013": {
+  "answer": 0,
+  "answerText": "जयशंकर प्रसाद",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0014": {
+  "answer": 3,
+  "answerText": "अण्डे के छिलके — सुरेन्द्र वर्मा",
+  "confidence": "high",
+  "note": "'अण्डे के छिलके' is Mohan Rakesh's one-act collection"
+ },
+ "HIN-GD-0015": {
+  "answer": 1,
+  "answerText": "मंगलसूत्र",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0016": {
+  "answer": 2,
+  "answerText": "प्रेमाश्रम",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0017": {
+  "answer": 0,
+  "answerText": "परख",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0018": {
+  "answer": 3,
+  "answerText": "यशपाल",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0019": {
+  "answer": 0,
+  "answerText": "अमृतलाल नागर",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0020": {
+  "answer": 3,
+  "answerText": "भगवतीचरण वर्मा",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0021": {
+  "answer": 0,
+  "answerText": "भीष्म साहनी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0022": {
+  "answer": 2,
+  "answerText": "वृन्दावनलाल वर्मा",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0023": {
+  "answer": 2,
+  "answerText": "हजारीप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0024": {
+  "answer": 1,
+  "answerText": "कृष्णा सोबती",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0025": {
+  "answer": 3,
+  "answerText": "काशीनाथ सिंह",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0026": {
+  "answer": 0,
+  "answerText": "गिरिराज किशोर",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0027": {
+  "answer": 0,
+  "answerText": "चन्द्रकान्ता",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0028": {
+  "answer": 2,
+  "answerText": "पं. गौरीदत्त",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0029": {
+  "answer": 3,
+  "answerText": "काला जल — भीष्म साहनी",
+  "confidence": "high",
+  "note": "'काला जल' is by Shani (गुलशेर खाँ शानी)"
+ },
+ "HIN-GD-0030": {
+  "answer": 1,
+  "answerText": "प्रेमचन्द",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0031": {
+  "answer": 3,
+  "answerText": "पंच परमेश्वर",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0032": {
+  "answer": 3,
+  "answerText": "सद्गति",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0033": {
+  "answer": 0,
+  "answerText": "हार की जीत",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0034": {
+  "answer": 2,
+  "answerText": "जयशंकर प्रसाद",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0035": {
+  "answer": 1,
+  "answerText": "चन्द्रधर शर्मा गुलेरी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0036": {
+  "answer": 2,
+  "answerText": "सुभद्राकुमारी चौहान",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0037": {
+  "answer": 0,
+  "answerText": "यशपाल",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0038": {
+  "answer": 3,
+  "answerText": "अज्ञेय",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0039": {
+  "answer": 1,
+  "answerText": "मोहन राकेश",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0040": {
+  "answer": 0,
+  "answerText": "कमलेश्वर",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0041": {
+  "answer": 3,
+  "answerText": "भीष्म साहनी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0042": {
+  "answer": 1,
+  "answerText": "शेखर जोशी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0043": {
+  "answer": 2,
+  "answerText": "फणीश्वरनाथ रेणु",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0044": {
+  "answer": 3,
+  "answerText": "ध्रुवयात्रा — यशपाल",
+  "confidence": "high",
+  "note": "'ध्रुवयात्रा' is Rajendra Yadav's novella"
+ },
+ "HIN-GD-0045": {
+  "answer": 3,
+  "answerText": "राहुल सांकृत्यायन",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0046": {
+  "answer": 1,
+  "answerText": "अमृतराय",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0047": {
+  "answer": 2,
+  "answerText": "निर्मल वर्मा",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0048": {
+  "answer": 0,
+  "answerText": "फ्रांसीसी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0049": {
+  "answer": 1,
+  "answerText": "सुभद्राकुमारी चौहान",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0050": {
+  "answer": 2,
+  "answerText": "सर्वेश्वरदयाल सक्सेना",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0051": {
+  "answer": 0,
+  "answerText": "मद्रास (चेन्नई)",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0052": {
+  "answer": 3,
+  "answerText": "डायरी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0053": {
+  "answer": 1,
+  "answerText": "अजातशत्रु",
+  "confidence": "high",
+  "note": "'अजातशत्रु' is Prasad's play"
+ },
+ "HIN-GD-0054": {
+  "answer": 3,
+  "answerText": "महावीरप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0055": {
+  "answer": 0,
+  "answerText": "प्रेमचन्द",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0056": {
+  "answer": 2,
+  "answerText": "आचार्य रामचन्द्र शुक्ल",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0057": {
+  "answer": 2,
+  "answerText": "जयशंकर प्रसाद",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0058": {
+  "answer": 1,
+  "answerText": "जैनेन्द्र कुमार",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0059": {
+  "answer": 3,
+  "answerText": "हजारीप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0060": {
+  "answer": 0,
+  "answerText": "यशपाल",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0061": {
+  "answer": 0,
+  "answerText": "निर्मल वर्मा",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0062": {
+  "answer": 2,
+  "answerText": "राहुल सांकृत्यायन",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0063": {
+  "answer": 1,
+  "answerText": "वासुदेवशरण अग्रवाल",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0064": {
+  "answer": 3,
+  "answerText": "हरिशंकर परसाई",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0065": {
+  "answer": 3,
+  "answerText": "रामधारी सिंह 'दिनकर'",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0066": {
+  "answer": 0,
+  "answerText": "शिवपूजन सहाय",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0067": {
+  "answer": 2,
+  "answerText": "सूर्यकान्त त्रिपाठी 'निराला'",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0068": {
+  "answer": 1,
+  "answerText": "रांगेय राघव",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0069": {
+  "answer": 2,
+  "answerText": "पाण्डेय बेचन शर्मा 'उग्र'",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0070": {
+  "answer": 0,
+  "answerText": "आचार्य चतुरसेन शास्त्री",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0071": {
+  "answer": 3,
+  "answerText": "प्रेमचन्द",
+  "confidence": "low",
+  "note": "Premchand's 'कलम, तलवार और त्याग' (1931 biographies); Amrit Rai (opt 0) is author of 'कलम का सिपाही' - recalled from memory, not web-checked"
+ },
+ "HIN-GD-0072": {
+  "answer": 1,
+  "answerText": "क-2, ख-4, ग-1, घ-3",
+  "confidence": "high",
+  "note": "क-अज्ञेय, ख-मोहन राकेश, ग-बेनीपुरी, घ-शरद जोशी"
+ },
+ "HIN-GD-0073": {
+  "answer": 1,
+  "answerText": "30 मई",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0074": {
+  "answer": 0,
+  "answerText": "राजा रामपाल सिंह",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0075": {
+  "answer": 3,
+  "answerText": "मदनमोहन मालवीय",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0076": {
+  "answer": 1,
+  "answerText": "प्रताप",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0077": {
+  "answer": 2,
+  "answerText": "रामरखसिंह सहगल",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0078": {
+  "answer": 3,
+  "answerText": "जागरण",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0079": {
+  "answer": 1,
+  "answerText": "1903",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0080": {
+  "answer": 2,
+  "answerText": "इण्डियन प्रेस, प्रयाग",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0081": {
+  "answer": 0,
+  "answerText": "नागरी प्रचारिणी सभा, काशी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0082": {
+  "answer": 1,
+  "answerText": "नयी कहानियाँ",
+  "confidence": "low",
+  "note": "Bhairavprasad Gupta edited 'नयी कहानियाँ' (1960-63); from memory"
+ },
+ "HIN-GD-0083": {
+  "answer": 2,
+  "answerText": "वसुधा",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0084": {
+  "answer": 0,
+  "answerText": "सुरेन्द्र प्रताप सिंह",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0085": {
+  "answer": 3,
+  "answerText": "प्रभाष जोशी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0086": {
+  "answer": 1,
+  "answerText": "अटल बिहारी वाजपेयी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0087": {
+  "answer": 3,
+  "answerText": "हनुमानप्रसाद पोद्दार",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0088": {
+  "answer": 0,
+  "answerText": "ब्राह्मण",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0089": {
+  "answer": 2,
+  "answerText": "हिन्दी साहित्य सम्मेलन, प्रयाग",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0090": {
+  "answer": 0,
+  "answerText": "हिन्दोस्थान, अभ्युदय, प्रताप, कल्याण",
+  "confidence": "high",
+  "note": "1885, 1907, 1913, 1926"
+ },
+ "HIN-GD-0091": {
+  "answer": 2,
+  "answerText": "भारतीय ज्ञानपीठ",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0092": {
+  "answer": 1,
+  "answerText": "भारतीय भाषा परिषद्, कोलकाता",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0093": {
+  "answer": 3,
+  "answerText": "डॉ. नगेन्द्र",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0094": {
+  "answer": 0,
+  "answerText": "रामविलास शर्मा",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0095": {
+  "answer": 0,
+  "answerText": "नामवर सिंह",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0096": {
+  "answer": 2,
+  "answerText": "विश्वनाथ त्रिपाठी",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0097": {
+  "answer": 1,
+  "answerText": "बच्चन सिंह",
+  "confidence": "high",
+  "note": "knowledge-based"
+ },
+ "HIN-GD-0098": {
+  "answer": 3,
+  "answerText": "हिन्दी आलोचना — नामवर सिंह",
+  "confidence": "high",
+  "note": "'हिन्दी आलोचना' is Vishwanath Tripathi's"
+ }
+}

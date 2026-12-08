@@ -1,0 +1,662 @@
+{
+ "HIN-RA-0001": {
+  "answer": 1,
+  "answerText": "भरतमुनि",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0002": {
+  "answer": 3,
+  "answerText": "अभिव्यक्ति",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0003": {
+  "answer": 2,
+  "answerText": "अभिनवगुप्त — आरोपवाद",
+  "confidence": "high",
+  "note": "आरोपवाद belongs to Lollata, not Abhinavagupta"
+ },
+ "HIN-RA-0004": {
+  "answer": 0,
+  "answerText": "व्यंग्य-व्यंजक सम्बन्ध",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0005": {
+  "answer": 2,
+  "answerText": "भट्टनायक",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0006": {
+  "answer": 1,
+  "answerText": "आनन्दवर्धन — काव्यप्रकाश",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0007": {
+  "answer": 0,
+  "answerText": "तैंतीस",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0008": {
+  "answer": 2,
+  "answerText": "आठ",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0009": {
+  "answer": 0,
+  "answerText": "उत्साह",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0010": {
+  "answer": 1,
+  "answerText": "भरतमुनि ने नाट्यशास्त्र में नौ रसों का निरूपण किया है।",
+  "confidence": "high",
+  "note": "Bharata lists 8 rasas (शान्त later), so statement false"
+ },
+ "HIN-RA-0011": {
+  "answer": 1,
+  "answerText": "आलम्बन विभाव",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0012": {
+  "answer": 2,
+  "answerText": "उद्दीपन विभाव",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0013": {
+  "answer": 3,
+  "answerText": "क-3, ख-4, ग-2, घ-1",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0014": {
+  "answer": 2,
+  "answerText": "वीर — क्रोध",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0015": {
+  "answer": 3,
+  "answerText": "शृंगार",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0016": {
+  "answer": 0,
+  "answerText": "49",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0017": {
+  "answer": 3,
+  "answerText": "रूप गोस्वामी",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0018": {
+  "answer": 1,
+  "answerText": "तैत्तिरीय उपनिषद्",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0019": {
+  "answer": 2,
+  "answerText": "संयोग शृंगार",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0020": {
+  "answer": 3,
+  "answerText": "वियोग शृंगार",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0021": {
+  "answer": 0,
+  "answerText": "हास्य",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0022": {
+  "answer": 1,
+  "answerText": "करुण",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0023": {
+  "answer": 2,
+  "answerText": "रौद्र",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0024": {
+  "answer": 3,
+  "answerText": "वीर",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0025": {
+  "answer": 0,
+  "answerText": "भयानक",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0026": {
+  "answer": 1,
+  "answerText": "वीभत्स",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0027": {
+  "answer": 2,
+  "answerText": "अद्भुत",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0028": {
+  "answer": 3,
+  "answerText": "शान्त",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0029": {
+  "answer": 0,
+  "answerText": "वात्सल्य",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0030": {
+  "answer": 1,
+  "answerText": "भक्ति",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0031": {
+  "answer": 0,
+  "answerText": "दोहा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0032": {
+  "answer": 1,
+  "answerText": "सोरठा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0033": {
+  "answer": 2,
+  "answerText": "चौपाई",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0034": {
+  "answer": 3,
+  "answerText": "24",
+  "confidence": "high",
+  "note": "count: 24 matra (11+13) = रोला; second line also 24"
+ },
+ "HIN-RA-0035": {
+  "answer": 1,
+  "answerText": "हरिगीतिका",
+  "confidence": "high",
+  "note": "28 matra (16+12) = हरिगीतिका"
+ },
+ "HIN-RA-0036": {
+  "answer": 2,
+  "answerText": "गीतिका",
+  "confidence": "high",
+  "note": "26 matra (14+12) = गीतिका"
+ },
+ "HIN-RA-0037": {
+  "answer": 1,
+  "answerText": "मनहरण कवित्त",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0038": {
+  "answer": 2,
+  "answerText": "मालिनी",
+  "confidence": "high",
+  "note": "15 varna: न न म य य, yati 8/7 = मालिनी"
+ },
+ "HIN-RA-0039": {
+  "answer": 0,
+  "answerText": "मन्दाक्रान्ता",
+  "confidence": "high",
+  "note": "17 varna: म भ न त त ग ग = मन्दाक्रान्ता"
+ },
+ "HIN-RA-0040": {
+  "answer": 3,
+  "answerText": "वसन्ततिलका",
+  "confidence": "high",
+  "note": "14 varna: त भ ज ज ग ग = वसन्ततिलका"
+ },
+ "HIN-RA-0041": {
+  "answer": 0,
+  "answerText": "नगण, भगण, भगण, रगण",
+  "confidence": "high",
+  "note": "न भ भ र = द्रुतविलम्बित"
+ },
+ "HIN-RA-0042": {
+  "answer": 1,
+  "answerText": "इन्द्रवज्रा",
+  "confidence": "high",
+  "note": "11 varna: त त ज ग ग = इन्द्रवज्रा (first varna guru)"
+ },
+ "HIN-RA-0043": {
+  "answer": 2,
+  "answerText": "शिखरिणी",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0044": {
+  "answer": 1,
+  "answerText": "रगण",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0045": {
+  "answer": 0,
+  "answerText": "लघु-गुरु-लघु",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0046": {
+  "answer": 2,
+  "answerText": "पिंगल",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0047": {
+  "answer": 0,
+  "answerText": "48",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0048": {
+  "answer": 3,
+  "answerText": "सोरठा सम मात्रिक छन्द है।",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0049": {
+  "answer": 0,
+  "answerText": "कुण्डलिया एक वर्णिक छन्द है।",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0050": {
+  "answer": 1,
+  "answerText": "रोला + उल्लाला",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0051": {
+  "answer": 2,
+  "answerText": "12 और 7",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0052": {
+  "answer": 0,
+  "answerText": "22 से 26",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0053": {
+  "answer": 3,
+  "answerText": "सात भगण और दो गुरु",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0054": {
+  "answer": 1,
+  "answerText": "सूर्यकान्त त्रिपाठी 'निराला'",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0055": {
+  "answer": 2,
+  "answerText": "सवैया",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0056": {
+  "answer": 3,
+  "answerText": "छप्पय",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0057": {
+  "answer": 3,
+  "answerText": "संयुक्त व्यंजन स्वयं गुरु होता है, उससे पहले वाला वर्ण नहीं।",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0058": {
+  "answer": 1,
+  "answerText": "5",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0059": {
+  "answer": 3,
+  "answerText": "क-2, ख-3, ग-4, घ-1",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0060": {
+  "answer": 0,
+  "answerText": "इन्द्रवज्रा — 13 वर्ण",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0061": {
+  "answer": 0,
+  "answerText": "यमक",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0062": {
+  "answer": 2,
+  "answerText": "सोना और धतूरा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0063": {
+  "answer": 1,
+  "answerText": "श्लेष",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0064": {
+  "answer": 3,
+  "answerText": "बारे और बढ़े",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0065": {
+  "answer": 1,
+  "answerText": "लाटानुप्रास",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0066": {
+  "answer": 2,
+  "answerText": "पुनरुक्तिप्रकाश",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0067": {
+  "answer": 2,
+  "answerText": "वक्रोक्ति",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0068": {
+  "answer": 1,
+  "answerText": "अन्त्यानुप्रास",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0069": {
+  "answer": 3,
+  "answerText": "अनुप्रास",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0070": {
+  "answer": 0,
+  "answerText": "मनका",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0071": {
+  "answer": 2,
+  "answerText": "उत्प्रेक्षा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0072": {
+  "answer": 1,
+  "answerText": "शब्दालंकार",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0073": {
+  "answer": 3,
+  "answerText": "क-3, ख-4, ग-2, घ-1",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0074": {
+  "answer": 0,
+  "answerText": "पुनरुक्तिप्रकाश में शब्द की आवृत्ति एक ही अर्थ में होती है, यमक में भिन्न अर्थों में",
+  "confidence": "high",
+  "note": "option 2 is also arguable (both shabdalankar traditionally) but 0 is the defining difference"
+ },
+ "HIN-RA-0075": {
+  "answer": 0,
+  "answerText": "काकु वक्रोक्ति",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0076": {
+  "answer": 3,
+  "answerText": "श्लेष अलंकार के लिए किसी शब्द की आवृत्ति आवश्यक होती है।",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0077": {
+  "answer": 0,
+  "answerText": "वीप्सा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0078": {
+  "answer": 1,
+  "answerText": "सभंगपद यमक",
+  "confidence": "high",
+  "note": "ही रे / हीरे: सभंगपद यमक"
+ },
+ "HIN-RA-0079": {
+  "answer": 3,
+  "answerText": "लाटानुप्रास — शब्द समान, पर प्रत्येक बार अर्थ भिन्न",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0080": {
+  "answer": 2,
+  "answerText": "सुन्दर वर्ण (अक्षर), सुन्दर रूप-रंग, सोना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0081": {
+  "answer": 2,
+  "answerText": "आश्रय",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0082": {
+  "answer": 3,
+  "answerText": "सुन्दर",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0083": {
+  "answer": 0,
+  "answerText": "पूर्णोपमा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0084": {
+  "answer": 3,
+  "answerText": "साधारण धर्म",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0085": {
+  "answer": 1,
+  "answerText": "मालोपमा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0086": {
+  "answer": 2,
+  "answerText": "रूपक",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0087": {
+  "answer": 3,
+  "answerText": "सांगरूपक",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0088": {
+  "answer": 1,
+  "answerText": "उत्प्रेक्षा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0089": {
+  "answer": 0,
+  "answerText": "सन्देह",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0090": {
+  "answer": 2,
+  "answerText": "भ्रान्तिमान",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0091": {
+  "answer": 1,
+  "answerText": "अतिशयोक्ति",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0092": {
+  "answer": 3,
+  "answerText": "अन्योक्ति",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0093": {
+  "answer": 1,
+  "answerText": "दृष्टान्त",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0094": {
+  "answer": 0,
+  "answerText": "उपमा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0095": {
+  "answer": 3,
+  "answerText": "व्यतिरेक",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0096": {
+  "answer": 0,
+  "answerText": "विभावना",
+  "confidence": "low",
+  "note": "standard answer विभावना (बिनु पद चलै); some books call it विरोधाभास - minor ambiguity"
+ },
+ "HIN-RA-0097": {
+  "answer": 0,
+  "answerText": "विरोधाभास में वास्तविक विरोध होता है, जिसका परिहार नहीं हो पाता।",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0098": {
+  "answer": 1,
+  "answerText": "विरोधाभास",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0099": {
+  "answer": 2,
+  "answerText": "दृष्टान्त में दो वाक्यों के बीच बिम्ब-प्रतिबिम्ब भाव होता है और वाचक शब्द नहीं होता।",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0100": {
+  "answer": 3,
+  "answerText": "स्मरण",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0101": {
+  "answer": 0,
+  "answerText": "तद्गुण",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0102": {
+  "answer": 1,
+  "answerText": "संसृष्टि",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0103": {
+  "answer": 1,
+  "answerText": "अंग्रेजी (पाश्चात्य) काव्यशास्त्र",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0104": {
+  "answer": 0,
+  "answerText": "काव्यलिंग",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0105": {
+  "answer": 2,
+  "answerText": "उल्लेख",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0106": {
+  "answer": 3,
+  "answerText": "अर्थान्तरन्यास",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0107": {
+  "answer": 0,
+  "answerText": "सन्देह अलंकार में उपमेय को निश्चयपूर्वक उपमान समझ लिया जाता है।",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0108": {
+  "answer": 0,
+  "answerText": "क-2, ख-3, ग-4, घ-1",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0109": {
+  "answer": 2,
+  "answerText": "हरिपद कोमल कमल-से",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-RA-0110": {
+  "answer": 2,
+  "answerText": "स्मरण — समान वस्तु को देखकर उसे निश्चयपूर्वक वही वस्तु समझ लेना",
+  "confidence": "high",
+  "note": "standard"
+ }
+}

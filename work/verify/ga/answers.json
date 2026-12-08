@@ -1,0 +1,602 @@
+{
+ "HIN-GA-0001": {
+  "answer": 1,
+  "answerText": "चिन्तामणि",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0002": {
+  "answer": 3,
+  "answerText": "कछुआ धरम",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0003": {
+  "answer": 0,
+  "answerText": "बालमुकुन्द गुप्त",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0004": {
+  "answer": 2,
+  "answerText": "हिन्दी प्रदीप",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0005": {
+  "answer": 2,
+  "answerText": "प्रतापनारायण मिश्र",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0006": {
+  "answer": 0,
+  "answerText": "आचार्य रामचन्द्र शुक्ल",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0007": {
+  "answer": 3,
+  "answerText": "छितवन की छाँह",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0008": {
+  "answer": 1,
+  "answerText": "विद्यानिवास मिश्र",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0009": {
+  "answer": 2,
+  "answerText": "कुबेरनाथ राय",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0010": {
+  "answer": 0,
+  "answerText": "हरिशंकर परसाई",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0011": {
+  "answer": 3,
+  "answerText": "अर्धनारीश्वर — महादेवी वर्मा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0012": {
+  "answer": 1,
+  "answerText": "'आत्मनेपद' हजारीप्रसाद द्विवेदी का निबन्ध-संग्रह है।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0013": {
+  "answer": 2,
+  "answerText": "बालकृष्ण भट्ट, महावीरप्रसाद द्विवेदी, रामचन्द्र शुक्ल, हजारीप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0014": {
+  "answer": 1,
+  "answerText": "हजारीप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0015": {
+  "answer": 0,
+  "answerText": "भारतेन्दु हरिश्चन्द्र",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0016": {
+  "answer": 3,
+  "answerText": "आलोक पर्व",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0017": {
+  "answer": 2,
+  "answerText": "वासुदेवशरण अग्रवाल",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0018": {
+  "answer": 0,
+  "answerText": "क-4, ख-1, ग-2, घ-3",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0019": {
+  "answer": 3,
+  "answerText": "आचार्य रामचन्द्र शुक्ल",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0020": {
+  "answer": 2,
+  "answerText": "'निषाद बाँसुरी' कुबेरनाथ राय का निबन्ध-संग्रह है।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0021": {
+  "answer": 1,
+  "answerText": "नहुष",
+  "confidence": "low",
+  "note": "Bhartendu named नहुष (Girdhardas) as first Hindi play; Anand Raghunandan is the usual textbook answer by others"
+ },
+ "HIN-GA-0022": {
+  "answer": 2,
+  "answerText": "रीवा-नरेश महाराज विश्वनाथ सिंह",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0023": {
+  "answer": 3,
+  "answerText": "मुद्राराक्षस",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0024": {
+  "answer": 0,
+  "answerText": "सत्यानाश फौजदार",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0025": {
+  "answer": 1,
+  "answerText": "अजातशत्रु, स्कन्दगुप्त, चन्द्रगुप्त, ध्रुवस्वामिनी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0026": {
+  "answer": 2,
+  "answerText": "क-3, ख-4, ग-1, घ-2",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0027": {
+  "answer": 1,
+  "answerText": "अम्बिका",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0028": {
+  "answer": 0,
+  "answerText": "अश्वघोष का 'सौन्दरनन्द'",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0029": {
+  "answer": 3,
+  "answerText": "अभिमन्यु",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0030": {
+  "answer": 2,
+  "answerText": "अंधा कुआँ",
+  "confidence": "low",
+  "note": "'अंधा कुआँ' not confirmed as his; other three are his"
+ },
+ "HIN-GA-0031": {
+  "answer": 0,
+  "answerText": "भुवनेश्वर",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0032": {
+  "answer": 3,
+  "answerText": "भोर का तारा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0033": {
+  "answer": 1,
+  "answerText": "जयशंकर प्रसाद",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0034": {
+  "answer": 2,
+  "answerText": "जगदीशचन्द्र माथुर",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0035": {
+  "answer": 3,
+  "answerText": "एक और द्रोणाचार्य — सुरेन्द्र वर्मा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0036": {
+  "answer": 0,
+  "answerText": "'लहरों के राजहंस' का नायक विलोम है।",
+  "confidence": "low",
+  "note": "Nand (not Vilom) is the hero; other statements true - fairly sure"
+ },
+ "HIN-GA-0037": {
+  "answer": 1,
+  "answerText": "रणधीर प्रेममोहिनी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0038": {
+  "answer": 0,
+  "answerText": "सुरेन्द्र वर्मा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0039": {
+  "answer": 3,
+  "answerText": "अंधा युग, आषाढ़ का एक दिन, लहरों के राजहंस, आधे-अधूरे",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0040": {
+  "answer": 2,
+  "answerText": "हबीब तनवीर",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0041": {
+  "answer": 0,
+  "answerText": "परीक्षा गुरु",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0042": {
+  "answer": 1,
+  "answerText": "श्रद्धाराम फुल्लौरी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0043": {
+  "answer": 3,
+  "answerText": "लवंगलता",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0044": {
+  "answer": 1,
+  "answerText": "सूरदास",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0045": {
+  "answer": 0,
+  "answerText": "गबन",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0046": {
+  "answer": 3,
+  "answerText": "क-4, ख-3, ग-2, घ-1",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0047": {
+  "answer": 2,
+  "answerText": "अप्सरा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0048": {
+  "answer": 1,
+  "answerText": "मृणाल",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0049": {
+  "answer": 0,
+  "answerText": "'शशि' 'नदी के द्वीप' की नायिका है।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0050": {
+  "answer": 3,
+  "answerText": "दिव्या",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0051": {
+  "answer": 0,
+  "answerText": "झूठा सच",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0052": {
+  "answer": 2,
+  "answerText": "क-3, ख-4, ग-1, घ-2",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0053": {
+  "answer": 0,
+  "answerText": "बीजगुप्त",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0054": {
+  "answer": 1,
+  "answerText": "भगवतीचरण वर्मा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0055": {
+  "answer": 2,
+  "answerText": "मृगनयनी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0056": {
+  "answer": 3,
+  "answerText": "तुलसीदास",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0057": {
+  "answer": 2,
+  "answerText": "बावनदास",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0058": {
+  "answer": 3,
+  "answerText": "आधा गाँव",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0059": {
+  "answer": 1,
+  "answerText": "शेखर: एक जीवनी, बाणभट्ट की आत्मकथा, मैला आँचल, राग दरबारी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0060": {
+  "answer": 3,
+  "answerText": "परीक्षा गुरु, चन्द्रकान्ता, चित्रलेखा, तमस",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0061": {
+  "answer": 2,
+  "answerText": "कितने पाकिस्तान — मन्नू भंडारी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0062": {
+  "answer": 3,
+  "answerText": "मन्नू भंडारी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0063": {
+  "answer": 0,
+  "answerText": "राजेन्द्र यादव",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0064": {
+  "answer": 1,
+  "answerText": "'बलचनमा' फणीश्वरनाथ रेणु का उपन्यास है।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0065": {
+  "answer": 2,
+  "answerText": "विराटा की पद्मिनी — हजारीप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0066": {
+  "answer": 2,
+  "answerText": "जहाज़ का पंछी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0067": {
+  "answer": 1,
+  "answerText": "विनोद कुमार शुक्ल",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0068": {
+  "answer": 0,
+  "answerText": "रेत समाधि",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0069": {
+  "answer": 1,
+  "answerText": "मदनमोहन",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0070": {
+  "answer": 3,
+  "answerText": "सूरज का सातवाँ घोड़ा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0071": {
+  "answer": 1,
+  "answerText": "इंदुमती",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0072": {
+  "answer": 2,
+  "answerText": "माधवराव सप्रे",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0073": {
+  "answer": 3,
+  "answerText": "क-4, ख-1, ग-2, घ-3",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0074": {
+  "answer": 0,
+  "answerText": "इंशा अल्ला खाँ",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0075": {
+  "answer": 2,
+  "answerText": "लहना सिंह",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0076": {
+  "answer": 3,
+  "answerText": "ताई",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0077": {
+  "answer": 1,
+  "answerText": "ईदगाह",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0078": {
+  "answer": 2,
+  "answerText": "हीरा और मोती — ठाकुर का कुआँ",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0079": {
+  "answer": 0,
+  "answerText": "नमक का दारोगा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0080": {
+  "answer": 3,
+  "answerText": "सोज़े वतन",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0081": {
+  "answer": 1,
+  "answerText": "क-2, ख-4, ग-1, घ-3",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0082": {
+  "answer": 2,
+  "answerText": "ग्राम",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0083": {
+  "answer": 1,
+  "answerText": "जैनेन्द्र कुमार",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0084": {
+  "answer": 2,
+  "answerText": "अपना-अपना भाग्य",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0085": {
+  "answer": 3,
+  "answerText": "अज्ञेय",
+  "confidence": "low",
+  "note": "recalled as Agyeya's story; web check failed"
+ },
+ "HIN-GA-0086": {
+  "answer": 1,
+  "answerText": "मलबे का मालिक",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0087": {
+  "answer": 0,
+  "answerText": "क-3, ख-1, ग-4, घ-2",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0088": {
+  "answer": 2,
+  "answerText": "मिस पाल — मन्नू भंडारी",
+  "confidence": "high",
+  "note": "own knowledge; web: MohanRakesh authored 'मिस पाल'"
+ },
+ "HIN-GA-0089": {
+  "answer": 3,
+  "answerText": "परिंदे",
+  "confidence": "low",
+  "note": "Namvar Singh: 'परिन्दे' vs 'दादी माँ' both cited in literature; chose परिन्दे"
+ },
+ "HIN-GA-0090": {
+  "answer": 2,
+  "answerText": "वापसी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0091": {
+  "answer": 0,
+  "answerText": "भीष्म साहनी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0092": {
+  "answer": 0,
+  "answerText": "सचेतन कहानी आन्दोलन के प्रवर्तक राजेन्द्र यादव थे।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0093": {
+  "answer": 2,
+  "answerText": "हंसा जाई अकेला",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0094": {
+  "answer": 3,
+  "answerText": "तीसरी कसम उर्फ़ मारे गए गुलफ़ाम",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0095": {
+  "answer": 0,
+  "answerText": "दीपा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0096": {
+  "answer": 1,
+  "answerText": "घंटा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0097": {
+  "answer": 3,
+  "answerText": "शिवप्रसाद सिंह",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0098": {
+  "answer": 1,
+  "answerText": "इंदुमती, दुलाईवाली, उसने कहा था, कफ़न",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0099": {
+  "answer": 0,
+  "answerText": "'दो बाँके' आचार्य चतुरसेन शास्त्री की कहानी है।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GA-0100": {
+  "answer": 1,
+  "answerText": "ओमप्रकाश वाल्मीकि",
+  "confidence": "high",
+  "note": "own knowledge"
+ }
+}

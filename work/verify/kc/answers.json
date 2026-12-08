@@ -1,0 +1,662 @@
+{
+ "HIN-KC-0001": {
+  "answer": 3,
+  "answerText": "दुःखिनी बाला",
+  "confidence": "low",
+  "note": "All four look like Bharatendu works (Dukhini Bala is attributed to him); no clean answer, 4 chosen by elimination"
+ },
+ "HIN-KC-0002": {
+  "answer": 0,
+  "answerText": "प्रेम-माधुरी",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0003": {
+  "answer": 1,
+  "answerText": "कविवचन सुधा — बालकृष्ण भट्ट",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0004": {
+  "answer": 2,
+  "answerText": "अमानत की 'इन्दर सभा'",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0005": {
+  "answer": 1,
+  "answerText": "प्रतापनारायण मिश्र",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0006": {
+  "answer": 2,
+  "answerText": "1880 ई.",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0007": {
+  "answer": 1,
+  "answerText": "1873 ई.",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0008": {
+  "answer": 0,
+  "answerText": "दुर्लभ बन्धु",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0009": {
+  "answer": 3,
+  "answerText": "वैदिकी हिंसा हिंसा न भवति",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0010": {
+  "answer": 0,
+  "answerText": "देश के धन का विदेश जाना (आर्थिक शोषण)",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0011": {
+  "answer": 1,
+  "answerText": "बदरीनारायण चौधरी 'प्रेमघन'",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0012": {
+  "answer": 2,
+  "answerText": "कविवचन सुधा, हरिश्चन्द्र मैगज़ीन, हिन्दी प्रदीप, ब्राह्मण",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0013": {
+  "answer": 3,
+  "answerText": "अम्बिकादत्त व्यास — नूतन ब्रह्मचारी",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0014": {
+  "answer": 2,
+  "answerText": "अम्बिकादत्त व्यास",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0015": {
+  "answer": 0,
+  "answerText": "1850–1900 ई.",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0016": {
+  "answer": 1,
+  "answerText": "इस युग तक काव्य की प्रमुख भाषा खड़ी बोली बन चुकी थी।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0017": {
+  "answer": 3,
+  "answerText": "अम्बिकादत्त व्यास",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0018": {
+  "answer": 0,
+  "answerText": "राधाचरण गोस्वामी",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0019": {
+  "answer": 1,
+  "answerText": "बदरीनारायण चौधरी 'प्रेमघन'",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0020": {
+  "answer": 2,
+  "answerText": "उनका जन्म प्रयाग में हुआ।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0021": {
+  "answer": 1,
+  "answerText": "1903 ई.",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0022": {
+  "answer": 2,
+  "answerText": "'जयद्रथ वध' रामकथा पर आधारित है।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0023": {
+  "answer": 1,
+  "answerText": "जयद्रथ वध, भारत-भारती, पंचवटी, साकेत",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0024": {
+  "answer": 0,
+  "answerText": "उर्मिला",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0025": {
+  "answer": 2,
+  "answerText": "रामचरित उपाध्याय",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0026": {
+  "answer": 1,
+  "answerText": "इसकी रचना दोहा-चौपाई शैली में हुई है।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0027": {
+  "answer": 1,
+  "answerText": "मिलन",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0028": {
+  "answer": 3,
+  "answerText": "श्रीधर पाठक",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0029": {
+  "answer": 1,
+  "answerText": "नाथूराम शर्मा 'शंकर'",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0030": {
+  "answer": 2,
+  "answerText": "मौर्य विजय",
+  "confidence": "low",
+  "note": "Jaya Bharat, Dwapar, Kisan are Gupta's; Maurya Vijay unverified, chosen by elimination"
+ },
+ "HIN-KC-0031": {
+  "answer": 3,
+  "answerText": "महात्मा गांधी",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0032": {
+  "answer": 0,
+  "answerText": "अयोध्यासिंह उपाध्याय 'हरिऔध'",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0033": {
+  "answer": 1,
+  "answerText": "चिन्तामणि",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0034": {
+  "answer": 3,
+  "answerText": "सूक्ष्म रहस्य-भावना और वैयक्तिक शृंगार इसकी केन्द्रीय प्रवृत्ति है।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0035": {
+  "answer": 1,
+  "answerText": "नई धारा : द्वितीय उत्थान",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0036": {
+  "answer": 3,
+  "answerText": "1914 ई.",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0037": {
+  "answer": 2,
+  "answerText": "रामनरेश त्रिपाठी",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0038": {
+  "answer": 0,
+  "answerText": "पंचवटी",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0039": {
+  "answer": 3,
+  "answerText": "क-2, ख-4, ग-1, घ-3",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0040": {
+  "answer": 0,
+  "answerText": "बालमुकुन्द गुप्त",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0041": {
+  "answer": 1,
+  "answerText": "1918–1936 ई.",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0042": {
+  "answer": 2,
+  "answerText": "मुकुटधर पाण्डेय",
+  "confidence": "low",
+  "note": "Mukutdhar Pandey standard; Sushil Kumar also cited"
+ },
+ "HIN-KC-0043": {
+  "answer": 0,
+  "answerText": "डॉ. नगेन्द्र",
+  "confidence": "low",
+  "note": "Attributed to Nagendra; unsure"
+ },
+ "HIN-KC-0044": {
+  "answer": 0,
+  "answerText": "श्रद्धा, लज्जा, इड़ा, रहस्य",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0045": {
+  "answer": 3,
+  "answerText": "चिन्ता",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0046": {
+  "answer": 1,
+  "answerText": "परिमल",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0047": {
+  "answer": 2,
+  "answerText": "झरना, आँसू, लहर, कामायनी",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0048": {
+  "answer": 2,
+  "answerText": "लहर",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0049": {
+  "answer": 3,
+  "answerText": "अपरा",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0050": {
+  "answer": 0,
+  "answerText": "चित्राधार",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0051": {
+  "answer": 1,
+  "answerText": "'पल्लव' की भूमिका",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0052": {
+  "answer": 3,
+  "answerText": "मानव",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0053": {
+  "answer": 0,
+  "answerText": "सुमित्रानन्दन पन्त",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0054": {
+  "answer": 3,
+  "answerText": "परिमल, गीतिका, कुकुरमुत्ता, नये पत्ते",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0055": {
+  "answer": 1,
+  "answerText": "राम की शक्तिपूजा",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0056": {
+  "answer": 0,
+  "answerText": "सरोज स्मृति",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0057": {
+  "answer": 2,
+  "answerText": "गुसाईं दत्त",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0058": {
+  "answer": 1,
+  "answerText": "नीहार, रश्मि, नीरजा, सांध्यगीत",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0059": {
+  "answer": 3,
+  "answerText": "पल्लव",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0060": {
+  "answer": 1,
+  "answerText": "महादेवी वर्मा",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0061": {
+  "answer": 2,
+  "answerText": "ग्राम्या",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0062": {
+  "answer": 1,
+  "answerText": "कृत्तिवास की बांग्ला रामायण",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0063": {
+  "answer": 3,
+  "answerText": "'लोकायतन' उनकी प्रारम्भिक छायावादी कृति है।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0064": {
+  "answer": 1,
+  "answerText": "छायावादी कवियों ने मुक्त छन्द का विरोध किया।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0065": {
+  "answer": 3,
+  "answerText": "चाँद",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0066": {
+  "answer": 1,
+  "answerText": "कर्ण",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0067": {
+  "answer": 3,
+  "answerText": "बालकृष्ण शर्मा 'नवीन'",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0068": {
+  "answer": 2,
+  "answerText": "महादेवी वर्मा — वीणा",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0069": {
+  "answer": 0,
+  "answerText": "बुद्धि",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0070": {
+  "answer": 2,
+  "answerText": "रामकुमार वर्मा",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0071": {
+  "answer": 2,
+  "answerText": "प्रथम अधिवेशन की अध्यक्षता जयशंकर प्रसाद ने की।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0072": {
+  "answer": 3,
+  "answerText": "इसमें व्यक्ति की अन्तर्मुखी कुण्ठा और शिल्प-प्रयोग केन्द्रीय है।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0073": {
+  "answer": 0,
+  "answerText": "पत्रहीन नग्न गाछ",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0074": {
+  "answer": 1,
+  "answerText": "हरिजन गाथा",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0075": {
+  "answer": 2,
+  "answerText": "केदारनाथ अग्रवाल",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0076": {
+  "answer": 3,
+  "answerText": "शिवमंगल सिंह 'सुमन' — फूल नहीं रंग बोलते हैं",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0077": {
+  "answer": 2,
+  "answerText": "अपूर्वा",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0078": {
+  "answer": 0,
+  "answerText": "केदारनाथ अग्रवाल",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0079": {
+  "answer": 1,
+  "answerText": "त्रिलोचन",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0080": {
+  "answer": 2,
+  "answerText": "रांगेय राघव",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0081": {
+  "answer": 3,
+  "answerText": "रांगेय राघव",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0082": {
+  "answer": 1,
+  "answerText": "मिट्टी की बारात",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0083": {
+  "answer": 0,
+  "answerText": "शिवमंगल सिंह 'सुमन'",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0084": {
+  "answer": 2,
+  "answerText": "1936–1943 ई.",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0085": {
+  "answer": 3,
+  "answerText": "नींद के बादल",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0086": {
+  "answer": 2,
+  "answerText": "डॉ. नगेन्द्र",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0087": {
+  "answer": 1,
+  "answerText": "चन्द्र गहना से लौटती बेर",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0088": {
+  "answer": 3,
+  "answerText": "ताप के ताए हुए दिन",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0089": {
+  "answer": 0,
+  "answerText": "त्रिलोचन",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0090": {
+  "answer": 1,
+  "answerText": "नागार्जुन",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0091": {
+  "answer": 1,
+  "answerText": "1943 ई.",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0092": {
+  "answer": 2,
+  "answerText": "धर्मवीर भारती",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0093": {
+  "answer": 2,
+  "answerText": "क-1, ख-2, ग-3, घ-1",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0094": {
+  "answer": 2,
+  "answerText": "रघुवीर सहाय",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0095": {
+  "answer": 0,
+  "answerText": "तार सप्तक, प्रतीक (पत्रिका), दूसरा सप्तक, तीसरा सप्तक",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0096": {
+  "answer": 3,
+  "answerText": "भग्नदूत",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0097": {
+  "answer": 0,
+  "answerText": "राहों के अन्वेषी",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0098": {
+  "answer": 2,
+  "answerText": "'शेखर : एक जीवनी' उनका काव्य-संग्रह है।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0099": {
+  "answer": 2,
+  "answerText": "आत्मजयी",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0100": {
+  "answer": 1,
+  "answerText": "आँगन के पार द्वार",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0101": {
+  "answer": 3,
+  "answerText": "गीतिनाट्य",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0102": {
+  "answer": 0,
+  "answerText": "रघुवीर सहाय",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0103": {
+  "answer": 1,
+  "answerText": "रघुवीर सहाय — कल सुनना मुझे",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0104": {
+  "answer": 0,
+  "answerText": "राधा",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0105": {
+  "answer": 0,
+  "answerText": "गिरिजाकुमार माथुर",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0106": {
+  "answer": 3,
+  "answerText": "अज्ञेय",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0107": {
+  "answer": 1,
+  "answerText": "इसने सामूहिक वर्ग-संघर्ष को अपना केन्द्रीय विषय बनाया।",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0108": {
+  "answer": 1,
+  "answerText": "केसरी कुमार",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0109": {
+  "answer": 2,
+  "answerText": "चुका भी हूँ नहीं मैं",
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KC-0110": {
+  "answer": 0,
+  "answerText": "खूँटियों पर टँगे लोग",
+  "confidence": "high",
+  "note": "from knowledge"
+ }
+}

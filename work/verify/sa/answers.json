@@ -1,0 +1,552 @@
+{
+ "HIN-SA-0001": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "रमा/रम+ईशः अ+ई=ए गुण"
+ },
+ "HIN-SA-0002": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "सदा+एव आ+ए=ऐ वृद्धि"
+ },
+ "HIN-SA-0003": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "इति+आदि यण्"
+ },
+ "HIN-SA-0004": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "ने+अनम् अयादि"
+ },
+ "HIN-SA-0005": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "विद्या+आलयः दीर्घ"
+ },
+ "HIN-SA-0006": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "आ+उ=ओ गुण"
+ },
+ "HIN-SA-0007": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "पौ+अकः अयादि"
+ },
+ "HIN-SA-0008": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "उ→व् यण्"
+ },
+ "HIN-SA-0009": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "ऋ→र् यण्"
+ },
+ "HIN-SA-0010": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "एङः पदान्तादति पूर्वरूप: हरेऽव"
+ },
+ "HIN-SA-0011": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "अ+ओ=औ वृद्धि"
+ },
+ "HIN-SA-0012": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "उ+उ=ऊ"
+ },
+ "HIN-SA-0013": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "अ+ऋ=अर् गुण"
+ },
+ "HIN-SA-0014": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "ओ+ए अयादि अव्: विष्णवे"
+ },
+ "HIN-SA-0015": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "अ+ए=ऐ"
+ },
+ "HIN-SA-0016": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "आ+ऋ=अर् (आर् नहीं); कथन असत्य"
+ },
+ "HIN-SA-0017": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "एत्येधत्यूठ्सु वृद्धि"
+ },
+ "HIN-SA-0018": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "ईदूदेद्द्विवचनं प्रगृह्यम्"
+ },
+ "HIN-SA-0019": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "स्वादीरेरिणोः वृद्धि"
+ },
+ "HIN-SA-0020": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "ऊढे प्रौढः"
+ },
+ "HIN-SA-0021": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "श्चुत्व"
+ },
+ "HIN-SA-0022": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "जश्त्व"
+ },
+ "HIN-SA-0023": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "यरोऽनुनासिकेऽनुनासिको वा"
+ },
+ "HIN-SA-0024": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "ष्टुत्व"
+ },
+ "HIN-SA-0025": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "मोऽनुस्वारः"
+ },
+ "HIN-SA-0026": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "जश्त्व"
+ },
+ "HIN-SA-0027": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "श्चुत्व"
+ },
+ "HIN-SA-0028": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "परसवर्ण ल"
+ },
+ "HIN-SA-0029": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "छे च तुक्"
+ },
+ "HIN-SA-0030": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "ष्टुत्व"
+ },
+ "HIN-SA-0031": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "स्→श् श्चुत्व"
+ },
+ "HIN-SA-0032": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "जश्त्व"
+ },
+ "HIN-SA-0033": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "चर्त्व"
+ },
+ "HIN-SA-0034": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "श्चुत्व ज्+ज्"
+ },
+ "HIN-SA-0035": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "सन्तोषः=सम्+तोषः अनुस्वार/परसवर्ण; ष्टुत्व नहीं"
+ },
+ "HIN-SA-0036": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "प्रत्यये भाषायां नित्यम् (मयट्) वाङ्मयम्; पर वा अनुनासिक से वाग्मयम् भी संभव | दो विकल्प संभव"
+ },
+ "HIN-SA-0037": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "झयो होऽन्यतरस्याम्"
+ },
+ "HIN-SA-0038": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "श्चुत्व; शश्छोऽटि से तच्श्शिवः भी वैकल्पिक, मानक तच्छिवः"
+ },
+ "HIN-SA-0039": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "ङमो ह्रस्वादचि ङमुण्नित्यम्"
+ },
+ "HIN-SA-0040": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "सम्राट् निपातन"
+ },
+ "HIN-SA-0041": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "यशोदा"
+ },
+ "HIN-SA-0042": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "विसर्ग→श्"
+ },
+ "HIN-SA-0043": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "रुत्व"
+ },
+ "HIN-SA-0044": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "नमस्पुरसोर्गत्योः"
+ },
+ "HIN-SA-0045": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "विसर्ग→ष् ष्टुत्व"
+ },
+ "HIN-SA-0046": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "रुत्व"
+ },
+ "HIN-SA-0047": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "ओ"
+ },
+ "HIN-SA-0048": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "आ"
+ },
+ "HIN-SA-0049": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "एतत्तदोः सुलोपोऽकोरनञ्समासे हलि: स गच्छति"
+ },
+ "HIN-SA-0050": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "ढ्रलोपे पूर्वस्य दीर्घः"
+ },
+ "HIN-SA-0051": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "अव्ययीभाव"
+ },
+ "HIN-SA-0052": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "इतरेतर"
+ },
+ "HIN-SA-0053": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "द्विगु"
+ },
+ "HIN-SA-0054": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "कर्मधारय"
+ },
+ "HIN-SA-0055": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "नञ् तत्पुरुष"
+ },
+ "HIN-SA-0056": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "षष्ठी तत्पुरुष"
+ },
+ "HIN-SA-0057": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "बहुव्रीहि"
+ },
+ "HIN-SA-0058": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "समीपे उप"
+ },
+ "HIN-SA-0059": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "समाहार"
+ },
+ "HIN-SA-0060": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "एकशेष (पिता मात्रा)"
+ },
+ "HIN-SA-0061": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "उपपद तत्पुरुष"
+ },
+ "HIN-SA-0062": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "कर्मधारय"
+ },
+ "HIN-SA-0063": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "भयादिभिः पञ्चमी"
+ },
+ "HIN-SA-0064": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "चतुर्थी तत्पुरुष"
+ },
+ "HIN-SA-0065": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "तृतीया तत्पुरुष"
+ },
+ "HIN-SA-0066": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "बहुव्रीहि"
+ },
+ "HIN-SA-0067": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "सप्तमी तत्पुरुष"
+ },
+ "HIN-SA-0068": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "अव्ययीभाव"
+ },
+ "HIN-SA-0069": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "द्विगु"
+ },
+ "HIN-SA-0070": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "महाराजः"
+ },
+ "HIN-SA-0071": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "सहयुक्तेऽप्रधाने"
+ },
+ "HIN-SA-0072": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "चतुर्थी"
+ },
+ "HIN-SA-0073": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "द्वितीया"
+ },
+ "HIN-SA-0074": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "रुच्यर्थानां प्रीयमाणः चतुर्थी"
+ },
+ "HIN-SA-0075": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "भीत्रार्थानां भयहेतुः पञ्चमी"
+ },
+ "HIN-SA-0076": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "अपादान"
+ },
+ "HIN-SA-0077": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "पृथग्विनानानाभिः"
+ },
+ "HIN-SA-0078": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "सम्प्रदान"
+ },
+ "HIN-SA-0079": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "क्रुधद्रुहेर्ष्यासूयार्थानां"
+ },
+ "HIN-SA-0080": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "स्पृहेरीप्सितः"
+ },
+ "HIN-SA-0081": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "अन्तरा द्वितीया"
+ },
+ "HIN-SA-0082": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "अङ्गविकारे तृतीया"
+ },
+ "HIN-SA-0083": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "जुगुप्सा पञ्चमी"
+ },
+ "HIN-SA-0084": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "निर्धारण षष्ठी/सप्तमी"
+ },
+ "HIN-SA-0085": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "पञ्चमी; वार्तिक से द्वितीया भी | दो विकल्प संभव पर विकल्प में द्वितीया नहीं"
+ },
+ "HIN-SA-0086": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "धिक् द्वितीया"
+ },
+ "HIN-SA-0087": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "अधिशीङ्स्थासां कर्म"
+ },
+ "HIN-SA-0088": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "कर्मप्रवचनीय अनु लक्षणे"
+ },
+ "HIN-SA-0089": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "अत्यन्तसंयोग"
+ },
+ "HIN-SA-0090": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "अकथित कर्म"
+ },
+ "HIN-SA-0091": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "क्त्वा"
+ },
+ "HIN-SA-0092": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "ल्यप्"
+ },
+ "HIN-SA-0093": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "तुमुन्"
+ },
+ "HIN-SA-0094": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "शतृ"
+ },
+ "HIN-SA-0095": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "मतुप्"
+ },
+ "HIN-SA-0096": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "तल्"
+ },
+ "HIN-SA-0097": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "शानच्"
+ },
+ "HIN-SA-0098": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "तव्यत्"
+ },
+ "HIN-SA-0099": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "अनीयर्"
+ },
+ "HIN-SA-0100": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "क्तवतु"
+ },
+ "HIN-SA-0101": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "इनि"
+ },
+ "HIN-SA-0102": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "ठक्"
+ },
+ "HIN-SA-0103": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "ण्वुल्"
+ },
+ "HIN-SA-0104": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "आहार"
+ },
+ "HIN-SA-0105": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "सह 22 उपसर्गों में नहीं"
+ },
+ "HIN-SA-0106": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "परि+हृ"
+ },
+ "HIN-SA-0107": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "दत्त्वा"
+ },
+ "HIN-SA-0108": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "क्तिन्"
+ },
+ "HIN-SA-0109": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "इञ्"
+ },
+ "HIN-SA-0110": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "यत्"
+ }
+}

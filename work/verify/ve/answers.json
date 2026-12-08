@@ -1,0 +1,554 @@
+{
+ "HIN-VE-0001": {
+  "answer": 0,
+  "answerText": "गुण सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0002": {
+  "answer": 1,
+  "answerText": "अभि + अर्थी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0003": {
+  "answer": 2,
+  "answerText": "व्यंजन सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0004": {
+  "answer": 3,
+  "answerText": "व्यंजन सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0005": {
+  "answer": 1,
+  "answerText": "वृद्धि सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0006": {
+  "answer": 2,
+  "answerText": "पितृ + आज्ञा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0007": {
+  "answer": 3,
+  "answerText": "अयादि सन्धि",
+  "confidence": "low",
+  "note": "नौ+इक: अयादि (औ->आव्); वृद्धि भी बताई जाती है, पर अयादि मानक"
+ },
+ "HIN-VE-0008": {
+  "answer": 0,
+  "answerText": "विसर्ग सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0009": {
+  "answer": 2,
+  "answerText": "तेजः + मय",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0010": {
+  "answer": 3,
+  "answerText": "विसर्ग सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0011": {
+  "answer": 0,
+  "answerText": "व्यंजन सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0012": {
+  "answer": 1,
+  "answerText": "वाक् + मय",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0013": {
+  "answer": 3,
+  "answerText": "सुरेश — सुर + ऐश",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0014": {
+  "answer": 0,
+  "answerText": "गुण सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0015": {
+  "answer": 1,
+  "answerText": "दीर्घ सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0016": {
+  "answer": 2,
+  "answerText": "विसर्ग सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0017": {
+  "answer": 0,
+  "answerText": "दीर्घ सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0018": {
+  "answer": 1,
+  "answerText": "व्यंजन सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0019": {
+  "answer": 2,
+  "answerText": "पो + इत्र",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0020": {
+  "answer": 3,
+  "answerText": "द्विगु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0021": {
+  "answer": 1,
+  "answerText": "द्वन्द्व",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0022": {
+  "answer": 2,
+  "answerText": "अव्ययीभाव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0023": {
+  "answer": 3,
+  "answerText": "अव्ययीभाव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0024": {
+  "answer": 0,
+  "answerText": "कर्मधारय",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0025": {
+  "answer": 2,
+  "answerText": "बहुव्रीहि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0026": {
+  "answer": 3,
+  "answerText": "बहुव्रीहि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0027": {
+  "answer": 0,
+  "answerText": "द्विगु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0028": {
+  "answer": 1,
+  "answerText": "नञ् तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0029": {
+  "answer": 3,
+  "answerText": "कर्म तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0030": {
+  "answer": 0,
+  "answerText": "करण तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0031": {
+  "answer": 1,
+  "answerText": "सम्प्रदान तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0032": {
+  "answer": 2,
+  "answerText": "अपादान तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0033": {
+  "answer": 0,
+  "answerText": "सम्बन्ध तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0034": {
+  "answer": 1,
+  "answerText": "अधिकरण तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0035": {
+  "answer": 2,
+  "answerText": "महादेव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0036": {
+  "answer": 3,
+  "answerText": "परि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0037": {
+  "answer": 1,
+  "answerText": "अनु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0038": {
+  "answer": 2,
+  "answerText": "बदनाम",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0039": {
+  "answer": 3,
+  "answerText": "आई",
+  "confidence": "low",
+  "note": "चौड़ा+आई मानक; चौड़ा+ई भी तर्कसंगत"
+ },
+ "HIN-VE-0040": {
+  "answer": 0,
+  "answerText": "त्व",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0041": {
+  "answer": 2,
+  "answerText": "नीति",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0042": {
+  "answer": 3,
+  "answerText": "आहट",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0043": {
+  "answer": 0,
+  "answerText": "संयोग",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0044": {
+  "answer": 1,
+  "answerText": "परिस्थिति",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0045": {
+  "answer": 3,
+  "answerText": "श्रीमती",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0046": {
+  "answer": 0,
+  "answerText": "पुनर्जन्म",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0047": {
+  "answer": 1,
+  "answerText": "गृहीत",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0048": {
+  "answer": 2,
+  "answerText": "सूक्ष्म",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0049": {
+  "answer": 0,
+  "answerText": "अत्यावश्यक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0050": {
+  "answer": 1,
+  "answerText": "कृतघ्न",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0051": {
+  "answer": 2,
+  "answerText": "वैज्ञानिक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0052": {
+  "answer": 3,
+  "answerText": "निर्विघ्न",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0053": {
+  "answer": 1,
+  "answerText": "उच्छृंखल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0054": {
+  "answer": 2,
+  "answerText": "प्रतिष्ठा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0055": {
+  "answer": 3,
+  "answerText": "रचयिता",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0056": {
+  "answer": 0,
+  "answerText": "पाठ्यक्रम",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0057": {
+  "answer": 2,
+  "answerText": "सौहार्द",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0058": {
+  "answer": 3,
+  "answerText": "धैर्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0059": {
+  "answer": 0,
+  "answerText": "आश्चर्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0060": {
+  "answer": 1,
+  "answerText": "सप्ताहिक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0061": {
+  "answer": 3,
+  "answerText": "गुरू",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0062": {
+  "answer": 0,
+  "answerText": "श्रद्धालु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0063": {
+  "answer": 1,
+  "answerText": "कृपया आप बैठिए।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0064": {
+  "answer": 2,
+  "answerText": "उसके सिर में दर्द है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0065": {
+  "answer": 0,
+  "answerText": "उसके पास कई पुस्तक हैं।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0066": {
+  "answer": 1,
+  "answerText": "मैं तुझे बुला रहा हूँ।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0067": {
+  "answer": 2,
+  "answerText": "यदि वह पढ़ता तो पास हो जाता।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0068": {
+  "answer": 3,
+  "answerText": "मुझसे अब चला नहीं जाता।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0069": {
+  "answer": 1,
+  "answerText": "यह इस विद्यालय का सर्वश्रेष्ठ विद्यार्थी है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0070": {
+  "answer": 2,
+  "answerText": "यह दही बहुत खट्टा है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0071": {
+  "answer": 3,
+  "answerText": "उसने परिश्रम किया, इसलिए वह सफल हुआ।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0072": {
+  "answer": 0,
+  "answerText": "वह प्रतिदिन रोज़ मन्दिर जाता है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0073": {
+  "answer": 2,
+  "answerText": "सीता ने गाना गाया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0074": {
+  "answer": 3,
+  "answerText": "वह अत्यन्त सुन्दर लड़की है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0075": {
+  "answer": 0,
+  "answerText": "यह राम की किताब है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0076": {
+  "answer": 1,
+  "answerText": "चोर पुलिस द्वारा पकड़ा गया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0077": {
+  "answer": 3,
+  "answerText": "आँधी आया है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0078": {
+  "answer": 0,
+  "answerText": "राम और श्याम ने रोटी खाई।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0079": {
+  "answer": 1,
+  "answerText": "बाहर बहुत लोग खड़े हैं।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0080": {
+  "answer": 2,
+  "answerText": "वह न केवल गाता है, बल्कि नाचता भी है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0081": {
+  "answer": 0,
+  "answerText": "वह कलम से लिख रहा है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0082": {
+  "answer": 1,
+  "answerText": "वह पुनः आया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0083": {
+  "answer": 2,
+  "answerText": "हाथी और साँप",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0084": {
+  "answer": 3,
+  "answerText": "जवाब और एक दिशा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0085": {
+  "answer": 1,
+  "answerText": "पर्वत",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0086": {
+  "answer": 2,
+  "answerText": "सूर्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0087": {
+  "answer": 3,
+  "answerText": "सूर्य और आक का पौधा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0088": {
+  "answer": 0,
+  "answerText": "हाथ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0089": {
+  "answer": 2,
+  "answerText": "पर्वत",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0090": {
+  "answer": 3,
+  "answerText": "नया और संख्या नौ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0091": {
+  "answer": 0,
+  "answerText": "सूर्य और दोस्त",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VE-0092": {
+  "answer": 1,
+  "answerText": "दिन और प्रहार",
+  "confidence": "high",
+  "note": ""
+ }
+}

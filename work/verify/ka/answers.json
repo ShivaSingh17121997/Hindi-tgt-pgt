@@ -1,0 +1,662 @@
+{
+ "HIN-KA-0001": {
+  "answer": 2,
+  "answerText": "आचार्य हजारीप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0002": {
+  "answer": 3,
+  "answerText": "विश्वनाथप्रसाद मिश्र — अपभ्रंश काल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0003": {
+  "answer": 0,
+  "answerText": "ढोला मारू रा दूहा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0004": {
+  "answer": 1,
+  "answerText": "विजयपाल रासो",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0005": {
+  "answer": 3,
+  "answerText": "नरपति नाल्ह",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0006": {
+  "answer": 2,
+  "answerText": "जयचन्द प्रकाश — जगनिक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0007": {
+  "answer": 1,
+  "answerText": "परमाल रासो",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0008": {
+  "answer": 0,
+  "answerText": "चन्दबरदाई",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0009": {
+  "answer": 2,
+  "answerText": "जल्हण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0010": {
+  "answer": 3,
+  "answerText": "गौरीशंकर हीराचन्द ओझा",
+  "confidence": "high",
+  "note": "ओझा ने अप्रामाणिक माना"
+ },
+ "HIN-KA-0011": {
+  "answer": 1,
+  "answerText": "राजमती",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0012": {
+  "answer": 0,
+  "answerText": "सन्देश रासक — जिनदत्त सूरि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0013": {
+  "answer": 1,
+  "answerText": "शालिभद्र सूरि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0014": {
+  "answer": 2,
+  "answerText": "हेमचन्द्र — प्रबन्धचिन्तामणि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0015": {
+  "answer": 3,
+  "answerText": "स्वयम्भू, पुष्पदन्त, हेमचन्द्र, मेरुतुंग",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0016": {
+  "answer": 2,
+  "answerText": "सरहपा, चन्दबरदाई, अमीर खुसरो, विद्यापति",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0017": {
+  "answer": 1,
+  "answerText": "गोरखनाथ मत्स्येन्द्रनाथ के गुरु थे।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0018": {
+  "answer": 0,
+  "answerText": "सरहपा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0019": {
+  "answer": 3,
+  "answerText": "सन्धा भाषा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0020": {
+  "answer": 1,
+  "answerText": "पीताम्बरदत्त बड़थ्वाल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0021": {
+  "answer": 0,
+  "answerText": "निजामुद्दीन औलिया",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0022": {
+  "answer": 2,
+  "answerText": "फारसी-हिन्दी पर्यायवाची शब्दों का कोश",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0023": {
+  "answer": 3,
+  "answerText": "कीर्तिलता",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0024": {
+  "answer": 3,
+  "answerText": "जयमयंक जसचन्द्रिका",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0025": {
+  "answer": 0,
+  "answerText": "अभिनव जयदेव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0026": {
+  "answer": 2,
+  "answerText": "उनकी 'पुरुष परीक्षा' अवहट्ठ में रचित वीरकाव्य है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0027": {
+  "answer": 1,
+  "answerText": "इनमें ऐतिहासिक तथ्यों की पूर्ण प्रामाणिकता मिलती है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0028": {
+  "answer": 1,
+  "answerText": "डिंगल",
+  "confidence": "high",
+  "note": "डिंगल बनाम पिंगल; डिंगल मानक उत्तर"
+ },
+ "HIN-KA-0029": {
+  "answer": 0,
+  "answerText": "69",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0030": {
+  "answer": 0,
+  "answerText": "राहुल सांकृत्यायन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0031": {
+  "answer": 0,
+  "answerText": "रामानन्द",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0032": {
+  "answer": 2,
+  "answerText": "धर्मदास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0033": {
+  "answer": 3,
+  "answerText": "'उलटबाँसी' बीजक का चौथा स्वतन्त्र भाग है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0034": {
+  "answer": 1,
+  "answerText": "आचार्य रामचन्द्र शुक्ल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0035": {
+  "answer": 2,
+  "answerText": "हजारीप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0036": {
+  "answer": 0,
+  "answerText": "श्यामसुन्दर दास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0037": {
+  "answer": 3,
+  "answerText": "डॉ. रामकुमार वर्मा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0038": {
+  "answer": 1,
+  "answerText": "कबीर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0039": {
+  "answer": 2,
+  "answerText": "मगहर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0040": {
+  "answer": 3,
+  "answerText": "रैदास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0041": {
+  "answer": 0,
+  "answerText": "उन्होंने स्वयं 'गुरु ग्रन्थ साहिब' का संकलन किया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0042": {
+  "answer": 1,
+  "answerText": "दादूदयाल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0043": {
+  "answer": 2,
+  "answerText": "सुन्दरदास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0044": {
+  "answer": 1,
+  "answerText": "चरणदास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0045": {
+  "answer": 3,
+  "answerText": "नामदेव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0046": {
+  "answer": 0,
+  "answerText": "पीपा — जाट किसान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0047": {
+  "answer": 2,
+  "answerText": "कबीर, नानक, दादूदयाल, सुन्दरदास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0048": {
+  "answer": 1,
+  "answerText": "सन्त कवियों ने अवतारवाद और मूर्तिपूजा का समर्थन किया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0049": {
+  "answer": 3,
+  "answerText": "आचार्य शुक्ल ने भक्ति का दक्षिण भारत से कोई सम्बन्ध स्वीकार नहीं किया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0050": {
+  "answer": 0,
+  "answerText": "सनकादि सम्प्रदाय — वल्लभाचार्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0051": {
+  "answer": 2,
+  "answerText": "क-2, ख-4, ग-3, घ-1",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0052": {
+  "answer": 0,
+  "answerText": "आचार्य रामचन्द्र शुक्ल",
+  "confidence": "low",
+  "note": "शुक्ल ने ज्ञानाश्रयी नाम दिया (वर्मा ने ज्ञानमार्गी)"
+ },
+ "HIN-KA-0053": {
+  "answer": 1,
+  "answerText": "1398 ई.",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0054": {
+  "answer": 3,
+  "answerText": "तलवंडी (ननकाना साहब)",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0055": {
+  "answer": 2,
+  "answerText": "उलटबाँसी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0056": {
+  "answer": 1,
+  "answerText": "रैदास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0057": {
+  "answer": 3,
+  "answerText": "वे स्वामी रामानन्द के प्रत्यक्ष शिष्य थे।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0058": {
+  "answer": 0,
+  "answerText": "रैदास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0059": {
+  "answer": 2,
+  "answerText": "नामदेव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0060": {
+  "answer": 1,
+  "answerText": "बेगमपुरा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0061": {
+  "answer": 1,
+  "answerText": "मधुमालती",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0062": {
+  "answer": 3,
+  "answerText": "कन्हावत — पैगम्बर मुहम्मद साहब की जीवन-कथा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0063": {
+  "answer": 2,
+  "answerText": "गन्धर्वसेन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0064": {
+  "answer": 0,
+  "answerText": "पद्मावती का तोता (सुआ), जिसने रत्नसेन को पद्मावती के रूप का वर्णन सुनाया",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0065": {
+  "answer": 3,
+  "answerText": "राघव चेतन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0066": {
+  "answer": 2,
+  "answerText": "रत्नसेन की मृत्यु अलाउद्दीन के साथ युद्ध में हुई।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0067": {
+  "answer": 1,
+  "answerText": "नागमती — बुद्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0068": {
+  "answer": 0,
+  "answerText": "शेरशाह सूरी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0069": {
+  "answer": 2,
+  "answerText": "1540 ई.",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0070": {
+  "answer": 3,
+  "answerText": "ठेठ (बोलचाल की) अवधी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0071": {
+  "answer": 0,
+  "answerText": "सात",
+  "confidence": "low",
+  "note": "सात अर्धाली+दोहा मानक पर विद्वान भेद करते"
+ },
+ "HIN-KA-0072": {
+  "answer": 1,
+  "answerText": "मलिक मुहम्मद जायसी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0073": {
+  "answer": 2,
+  "answerText": "नागमती वियोग खण्ड",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0074": {
+  "answer": 3,
+  "answerText": "सैयद अशरफ जहाँगीर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0075": {
+  "answer": 1,
+  "answerText": "जहाँगीर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0076": {
+  "answer": 0,
+  "answerText": "जौनपुर के सुल्तान हुसैनशाह",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0077": {
+  "answer": 3,
+  "answerText": "क-3, ख-4, ग-1, घ-2",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0078": {
+  "answer": 2,
+  "answerText": "अनुराग बाँसुरी — उसमान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0079": {
+  "answer": 1,
+  "answerText": "मनोहर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0080": {
+  "answer": 0,
+  "answerText": "सुजान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0081": {
+  "answer": 3,
+  "answerText": "लोरिक और चन्दा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0082": {
+  "answer": 1,
+  "answerText": "मृगावती, पद्मावत, चित्रावली, इन्द्रावती",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0083": {
+  "answer": 3,
+  "answerText": "सूफी मत में ईश्वर-प्राप्ति के लिए प्रेम को अनावश्यक माना गया है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0084": {
+  "answer": 2,
+  "answerText": "इनमें साधक (आत्मा) को नायिका और परमात्मा को नायक के रूप में चित्रित किया गया है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0085": {
+  "answer": 1,
+  "answerText": "कथा सर्गों में बँटी होती है और प्रत्येक सर्ग के अन्त में छन्द बदल दिया जाता है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0086": {
+  "answer": 0,
+  "answerText": "आचार्य रामचन्द्र शुक्ल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0087": {
+  "answer": 2,
+  "answerText": "प्रेममार्गी (सूफी) शाखा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0088": {
+  "answer": 1,
+  "answerText": "जोगी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0089": {
+  "answer": 0,
+  "answerText": "अलाउद्दीन के चित्तौड़-आक्रमण की ऐतिहासिक घटना",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0090": {
+  "answer": 0,
+  "answerText": "जायस",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0091": {
+  "answer": 1,
+  "answerText": "कवियों के नामों के वर्णानुक्रम में",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0092": {
+  "answer": 0,
+  "answerText": "1839 ई.",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0093": {
+  "answer": 2,
+  "answerText": "शिवसिंह सरोज",
+  "confidence": "high",
+  "note": "ग्रियर्सन ने शिवसिंह सरोज से सर्वाधिक सहायता ली (समीक्षा से पुष्ट)"
+ },
+ "HIN-KA-0094": {
+  "answer": 3,
+  "answerText": "डॉ. रामकुमार वर्मा — कला काल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0095": {
+  "answer": 1,
+  "answerText": "क-2, ख-4, ग-3, घ-1",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0096": {
+  "answer": 0,
+  "answerText": "हिन्दी शब्दसागर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0097": {
+  "answer": 2,
+  "answerText": "आचार्य रामचन्द्र शुक्ल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0098": {
+  "answer": 1,
+  "answerText": "मिश्रबन्धु विनोद",
+  "confidence": "low",
+  "note": "शुक्ल ने सरोज व विनोद दोनों का उल्लेख किया; स्मृति से विनोद चुना, पुष्टि नहीं"
+ },
+ "HIN-KA-0099": {
+  "answer": 3,
+  "answerText": "डॉ. रामकुमार वर्मा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0100": {
+  "answer": 2,
+  "answerText": "हिन्दी साहित्य का दूसरा इतिहास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0101": {
+  "answer": 0,
+  "answerText": "डॉ. गणपतिचन्द्र गुप्त",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0102": {
+  "answer": 1,
+  "answerText": "हिन्दी साहित्य का बृहत् इतिहास — मिश्रबन्धु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0103": {
+  "answer": 3,
+  "answerText": "शिवसिंह सरोज, मिश्रबन्धु विनोद, शुक्ल का हिन्दी साहित्य का इतिहास, हिन्दी साहित्य का आलोचनात्मक इतिहास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0104": {
+  "answer": 0,
+  "answerText": "कृष्णबिहारी मिश्र",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0105": {
+  "answer": 2,
+  "answerText": "गद्यकाल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0106": {
+  "answer": 3,
+  "answerText": "नाभादास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0107": {
+  "answer": 0,
+  "answerText": "उस काल में विशेष ढंग की रचनाओं की प्रचुरता और उनकी प्रसिद्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0108": {
+  "answer": 1,
+  "answerText": "जॉर्ज ग्रियर्सन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0109": {
+  "answer": 1,
+  "answerText": "'शिवसिंह सरोज' अंग्रेजी भाषा में लिखा गया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-KA-0110": {
+  "answer": 2,
+  "answerText": "सन्धिकाल और चारणकाल",
+  "confidence": "high",
+  "note": ""
+ }
+}

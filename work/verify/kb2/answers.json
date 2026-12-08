@@ -1,0 +1,230 @@
+{
+ "HIN-KB-0063": {
+  "answer": 0,
+  "answerText": "वल्लभाचार्य",
+  "confidence": "high",
+  "note": "सुबोधिनी वल्लभाचार्य"
+ },
+ "HIN-KB-0064": {
+  "answer": 0,
+  "answerText": "मर्यादा और लोकमंगल की भावना इस धारा की केन्द्रीय प्रवृत्ति है।",
+  "confidence": "high",
+  "note": "मर्यादा/लोकमंगल तुलसी-रामभक्ति की प्रवृत्ति"
+ },
+ "HIN-KB-0065": {
+  "answer": 1,
+  "answerText": "सत्यनारायण 'कविरत्न' — प्रियप्रवास",
+  "confidence": "high",
+  "note": "प्रियप्रवास हरिऔध; कविरत्न का भ्रमरगीत"
+ },
+ "HIN-KB-0066": {
+  "answer": 2,
+  "answerText": "वात्सल्य",
+  "confidence": "high",
+  "note": "वात्सल्य"
+ },
+ "HIN-KB-0067": {
+  "answer": 1,
+  "answerText": "श्रीमद्भागवत",
+  "confidence": "high",
+  "note": "भागवत"
+ },
+ "HIN-KB-0068": {
+  "answer": 2,
+  "answerText": "गऊघाट",
+  "confidence": "high",
+  "note": "गऊघाट"
+ },
+ "HIN-KB-0069": {
+  "answer": 0,
+  "answerText": "कृष्णदास",
+  "confidence": "high",
+  "note": "कृष्णदास अधिकारी"
+ },
+ "HIN-KB-0070": {
+  "answer": 3,
+  "answerText": "सूरदास",
+  "confidence": "high",
+  "note": "सूर"
+ },
+ "HIN-KB-0071": {
+  "answer": 1,
+  "answerText": "संवत् 1700–1900",
+  "confidence": "high",
+  "note": "शुक्ल 1700-1900"
+ },
+ "HIN-KB-0072": {
+  "answer": 3,
+  "answerText": "अ-3, ब-1, स-4, द-2",
+  "confidence": "high",
+  "note": "रीतिकाल-शुक्ल, अलंकृत-मिश्रबन्धु, शृंगार-विश्वनाथप्रसाद, कलाकाल-रसाल"
+ },
+ "HIN-KB-0073": {
+  "answer": 2,
+  "answerText": "चिन्तामणि",
+  "confidence": "high",
+  "note": "चिन्तामणि"
+ },
+ "HIN-KB-0074": {
+  "answer": 0,
+  "answerText": "चिन्तामणि",
+  "confidence": "high",
+  "note": "चिन्तामणि"
+ },
+ "HIN-KB-0075": {
+  "answer": 2,
+  "answerText": "विश्वनाथप्रसाद मिश्र",
+  "confidence": "low",
+  "note": "विश्वनाथप्रसाद मिश्र (कुछ स्रोत नगेन्द्र कहते हैं; WebSearch में दोनों मिले)"
+ },
+ "HIN-KB-0076": {
+  "answer": 3,
+  "answerText": "बिहारी",
+  "confidence": "high",
+  "note": "बिहारी"
+ },
+ "HIN-KB-0077": {
+  "answer": 0,
+  "answerText": "पद्माकर",
+  "confidence": "high",
+  "note": "पद्माकर रीतिबद्ध"
+ },
+ "HIN-KB-0078": {
+  "answer": 1,
+  "answerText": "बिहारी",
+  "confidence": "high",
+  "note": "बिहारी"
+ },
+ "HIN-KB-0079": {
+  "answer": 0,
+  "answerText": "अ-3, ब-4, स-2, द-1",
+  "confidence": "high",
+  "note": "रत्नाकर-बिहारी रत्नाकर; वाग्विभूति-विश्वनाथप्रसाद; देव और बिहारी-कृष्णबिहारी; संजीवन-पद्मसिंह"
+ },
+ "HIN-KB-0080": {
+  "answer": 2,
+  "answerText": "मिर्जा राजा जयसिंह",
+  "confidence": "high",
+  "note": "जयसिंह"
+ },
+ "HIN-KB-0081": {
+  "answer": 3,
+  "answerText": "घनानन्द",
+  "confidence": "high",
+  "note": "घनानन्द"
+ },
+ "HIN-KB-0082": {
+  "answer": 1,
+  "answerText": "विरहवारीश",
+  "confidence": "high",
+  "note": "विरहवारीश बोधा की"
+ },
+ "HIN-KB-0083": {
+  "answer": 0,
+  "answerText": "बोधा",
+  "confidence": "high",
+  "note": "बोधा"
+ },
+ "HIN-KB-0084": {
+  "answer": 2,
+  "answerText": "आलम — इश्कनामा",
+  "confidence": "high",
+  "note": "इश्कनामा बोधा का"
+ },
+ "HIN-KB-0085": {
+  "answer": 3,
+  "answerText": "छत्रप्रकाश",
+  "confidence": "high",
+  "note": "छत्रप्रकाश लाल कवि"
+ },
+ "HIN-KB-0086": {
+  "answer": 0,
+  "answerText": "अलंकार",
+  "confidence": "high",
+  "note": "अलंकार"
+ },
+ "HIN-KB-0087": {
+  "answer": 1,
+  "answerText": "पद्माकर",
+  "confidence": "high",
+  "note": "पद्माकर"
+ },
+ "HIN-KB-0088": {
+  "answer": 2,
+  "answerText": "भिखारीदास",
+  "confidence": "high",
+  "note": "भिखारीदास"
+ },
+ "HIN-KB-0089": {
+  "answer": 3,
+  "answerText": "भावविलास",
+  "confidence": "high",
+  "note": "भावविलास देव"
+ },
+ "HIN-KB-0090": {
+  "answer": 1,
+  "answerText": "अ-2, ब-4, स-1, द-3",
+  "confidence": "high",
+  "note": "कुलपति-रसरहस्य, जसवन्त-भाषाभूषण, सोमनाथ-रसपीयूषनिधि, प्रताप-व्यंग्यार्थकौमुदी"
+ },
+ "HIN-KB-0091": {
+  "answer": 0,
+  "answerText": "केशवदास",
+  "confidence": "high",
+  "note": "केशव"
+ },
+ "HIN-KB-0092": {
+  "answer": 2,
+  "answerText": "'रसिकप्रिया' अलंकार-निरूपण का ग्रन्थ है।",
+  "confidence": "high",
+  "note": "रसिकप्रिया रस/नायिकाभेद ग्रन्थ"
+ },
+ "HIN-KB-0093": {
+  "answer": 3,
+  "answerText": "ललितललाम",
+  "confidence": "high",
+  "note": "ललितललाम"
+ },
+ "HIN-KB-0094": {
+  "answer": 1,
+  "answerText": "वृन्द",
+  "confidence": "high",
+  "note": "वृन्द"
+ },
+ "HIN-KB-0095": {
+  "answer": 0,
+  "answerText": "कुण्डलिया",
+  "confidence": "high",
+  "note": "कुण्डलिया"
+ },
+ "HIN-KB-0096": {
+  "answer": 2,
+  "answerText": "केशवदास, बिहारी, भूषण, पद्माकर",
+  "confidence": "high",
+  "note": "केशव, बिहारी, भूषण, पद्माकर"
+ },
+ "HIN-KB-0097": {
+  "answer": 1,
+  "answerText": "इस काल की प्रधान काव्यभाषा अवधी थी।",
+  "confidence": "high",
+  "note": "ब्रजभाषा थी"
+ },
+ "HIN-KB-0098": {
+  "answer": 3,
+  "answerText": "चन्द्रशेखर वाजपेयी",
+  "confidence": "high",
+  "note": "चन्द्रशेखर वाजपेयी"
+ },
+ "HIN-KB-0099": {
+  "answer": 2,
+  "answerText": "षड्ऋतु वर्णन और श्लेष",
+  "confidence": "high",
+  "note": "ऋतु वर्णन-श्लेष"
+ },
+ "HIN-KB-0100": {
+  "answer": 1,
+  "answerText": "रसलीन",
+  "confidence": "high",
+  "note": "रसलीन"
+ }
+}

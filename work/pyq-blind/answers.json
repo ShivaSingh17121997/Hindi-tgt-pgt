@@ -1,0 +1,627 @@
+{
+ "1": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "2": {
+  "answer": "D",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "3": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "4": {
+  "answer": "D",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "5": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "6": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "7": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "8": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "9": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "10": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "11": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "12": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "13": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "14": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "15": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "16": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "17": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "18": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "19": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "20": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "21": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "22": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "23": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "24": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "25": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "26": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "27": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "28": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "29": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "30": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "31": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "32": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "33": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "34": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "35": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "36": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "37": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "38": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "39": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "40": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "41": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "42": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "43": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "44": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "45": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "46": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "47": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "48": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "49": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "50": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "51": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "52": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "53": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "54": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "55": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "56": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "57": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "58": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "59": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "60": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "61": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "62": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "63": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "64": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "65": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "66": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "67": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "68": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "69": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "70": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "71": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "72": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "73": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "74": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "75": {
+  "answer": "D",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "76": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "77": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "78": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "79": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "80": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "81": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "82": {
+  "answer": "D",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "83": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "84": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "85": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "86": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "87": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "88": {
+  "answer": "D",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "89": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "90": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "91": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "92": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "93": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "94": {
+  "answer": "A",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "95": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "96": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "97": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "98": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "99": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "100": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "101": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "102": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "103": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "104": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "105": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "106": {
+  "answer": "D",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "107": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "108": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "109": {
+  "answer": "C",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "110": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "111": {
+  "answer": "D",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "112": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "113": {
+  "answer": "B",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "114": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "115": {
+  "answer": "D",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "116": {
+  "answer": "D",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "117": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "118": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "119": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "120": {
+  "answer": "D",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "121": {
+  "answer": "B",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "122": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "123": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ },
+ "124": {
+  "answer": "A",
+  "confidence": "low",
+  "note": "blind answer from own knowledge"
+ },
+ "125": {
+  "answer": "C",
+  "confidence": "high",
+  "note": "blind answer from own knowledge"
+ }
+}

@@ -1,0 +1,578 @@
+{
+ "HIN-KE-0001": {
+  "answer": 2,
+  "answerText": "प्रतापनारायण मिश्र",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0002": {
+  "answer": 0,
+  "answerText": "विशाखदत्त",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0003": {
+  "answer": 3,
+  "answerText": "मिर्ज़ापुर",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0004": {
+  "answer": 1,
+  "answerText": "श्रद्धाराम फिल्लौरी",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0005": {
+  "answer": 1,
+  "answerText": "भारतेन्दु हरिश्चन्द्र",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0006": {
+  "answer": 3,
+  "answerText": "मैथिलीशरण गुप्त",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0007": {
+  "answer": 0,
+  "answerText": "महावीरप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0008": {
+  "answer": 2,
+  "answerText": "रामनरेश त्रिपाठी",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0009": {
+  "answer": 3,
+  "answerText": "महावीरप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0010": {
+  "answer": 1,
+  "answerText": "मैथिलीशरण गुप्त",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0011": {
+  "answer": 2,
+  "answerText": "पथिक",
+  "confidence": "high",
+  "note": "पथिक रामनरेश त्रिपाठी की"
+ },
+ "HIN-KE-0012": {
+  "answer": 0,
+  "answerText": "अयोध्यासिंह उपाध्याय 'हरिऔध'",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0013": {
+  "answer": 0,
+  "answerText": "क-4, ख-3, ग-1, घ-2",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0014": {
+  "answer": 2,
+  "answerText": "प्रयाग (इलाहाबाद)",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0015": {
+  "answer": 0,
+  "answerText": "15",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0016": {
+  "answer": 3,
+  "answerText": "आनन्द",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0017": {
+  "answer": 1,
+  "answerText": "कामायनी",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0018": {
+  "answer": 1,
+  "answerText": "गीतिनाट्य",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0019": {
+  "answer": 3,
+  "answerText": "जयशंकर प्रसाद",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0020": {
+  "answer": 0,
+  "answerText": "सुमित्रानन्दन पन्त",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0021": {
+  "answer": 2,
+  "answerText": "सूर्यकान्त त्रिपाठी 'निराला'",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0022": {
+  "answer": 3,
+  "answerText": "सूर्यकान्त त्रिपाठी 'निराला'",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0023": {
+  "answer": 3,
+  "answerText": "बालकृष्ण शर्मा 'नवीन' — रेणुका",
+  "confidence": "high",
+  "note": "रेणुका दिनकर की"
+ },
+ "HIN-KE-0024": {
+  "answer": 1,
+  "answerText": "महादेवी वर्मा",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0025": {
+  "answer": 2,
+  "answerText": "हरिवंशराय बच्चन",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0026": {
+  "answer": 0,
+  "answerText": "शान्तिपर्व",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0027": {
+  "answer": 2,
+  "answerText": "सुभद्राकुमारी चौहान",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0028": {
+  "answer": 0,
+  "answerText": "कर्मवीर",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0029": {
+  "answer": 3,
+  "answerText": "सूर्यकान्त त्रिपाठी 'निराला'",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0030": {
+  "answer": 1,
+  "answerText": "उमर खय्याम",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0031": {
+  "answer": 1,
+  "answerText": "1926 ई.",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0032": {
+  "answer": 3,
+  "answerText": "विरह-वेदना प्रधान",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0033": {
+  "answer": 0,
+  "answerText": "विद्यापति",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0034": {
+  "answer": 2,
+  "answerText": "त्रिलोचन",
+  "confidence": "low",
+  "note": "दिगन्त=त्रिलोचन (स्मृति)"
+ },
+ "HIN-KE-0035": {
+  "answer": 3,
+  "answerText": "शिवमंगल सिंह 'सुमन'",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0036": {
+  "answer": 1,
+  "answerText": "नागार्जुन",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0037": {
+  "answer": 2,
+  "answerText": "रांगेय राघव",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0038": {
+  "answer": 3,
+  "answerText": "त्रिलोचन — हजार-हजार बाँहों वाली",
+  "confidence": "high",
+  "note": "हजार-हजार बाँहों वाली नागार्जुन की"
+ },
+ "HIN-KE-0039": {
+  "answer": 0,
+  "answerText": "नन्दकिशोर आचार्य",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0040": {
+  "answer": 2,
+  "answerText": "शकुन्त माथुर",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0041": {
+  "answer": 0,
+  "answerText": "नामवर सिंह",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0042": {
+  "answer": 3,
+  "answerText": "कुँवर नारायण",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0043": {
+  "answer": 1,
+  "answerText": "गजानन माधव मुक्तिबोध",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0044": {
+  "answer": 1,
+  "answerText": "वीरेन डंगवाल",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0045": {
+  "answer": 2,
+  "answerText": "वीरेन डंगवाल — हम जो देखते हैं",
+  "confidence": "high",
+  "note": "हम जो देखते हैं मंगलेश की"
+ },
+ "HIN-KE-0046": {
+  "answer": 3,
+  "answerText": "1979 ई.",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0047": {
+  "answer": 0,
+  "answerText": "शम्भुनाथ सिंह",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0048": {
+  "answer": 2,
+  "answerText": "भवानीप्रसाद मिश्र",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0049": {
+  "answer": 3,
+  "answerText": "गोपालदास 'नीरज'",
+  "confidence": "high",
+  "note": "आसावरी=नीरज 1963 (वेब से पुष्ट)"
+ },
+ "HIN-KE-0050": {
+  "answer": 1,
+  "answerText": "भवानीप्रसाद मिश्र",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0051": {
+  "answer": 2,
+  "answerText": "हरिवंशराय बच्चन",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0052": {
+  "answer": 0,
+  "answerText": "महावीरप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0053": {
+  "answer": 2,
+  "answerText": "राहुल सांकृत्यायन",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0054": {
+  "answer": 0,
+  "answerText": "हजारीप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0055": {
+  "answer": 3,
+  "answerText": "विश्वनाथ त्रिपाठी",
+  "confidence": "low",
+  "note": "सरल इतिहास: विश्वनाथ त्रिपाठी (स्मृति)"
+ },
+ "HIN-KE-0056": {
+  "answer": 1,
+  "answerText": "मिश्रबन्धु",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0057": {
+  "answer": 1,
+  "answerText": "ग्रियर्सन का इतिहास, हिन्दी नवरत्न, मिश्रबन्धु विनोद, शुक्ल का इतिहास",
+  "confidence": "high",
+  "note": "नवरत्न 1910 < विनोद 1913"
+ },
+ "HIN-KE-0058": {
+  "answer": 3,
+  "answerText": "नलिन विलोचन शर्मा",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0059": {
+  "answer": 0,
+  "answerText": "रामचरितमानस",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0060": {
+  "answer": 2,
+  "answerText": "दुष्यन्त कुमार",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0061": {
+  "answer": 0,
+  "answerText": "क-2, ख-4, ग-3, घ-1",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0062": {
+  "answer": 3,
+  "answerText": "सूरदास",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0063": {
+  "answer": 1,
+  "answerText": "मीराबाई",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0064": {
+  "answer": 2,
+  "answerText": "प्रेमचन्द",
+  "confidence": "high",
+  "note": "प्रेमचन्द (प्रगतिशील लेखक संघ अध्यक्षीय भाषण) "
+ },
+ "HIN-KE-0065": {
+  "answer": 0,
+  "answerText": "कीर्तिलता",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0066": {
+  "answer": 2,
+  "answerText": "नरोत्तमदास",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0067": {
+  "answer": 0,
+  "answerText": "पद्मावत",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0068": {
+  "answer": 3,
+  "answerText": "प्रियप्रवास",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0069": {
+  "answer": 1,
+  "answerText": "मैथिलीशरण गुप्त",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0070": {
+  "answer": 1,
+  "answerText": "सूर्यकान्त त्रिपाठी 'निराला'",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0071": {
+  "answer": 3,
+  "answerText": "महादेवी वर्मा",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0072": {
+  "answer": 0,
+  "answerText": "रश्मिरथी",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0073": {
+  "answer": 2,
+  "answerText": "हरिवंशराय बच्चन",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0074": {
+  "answer": 3,
+  "answerText": "नागार्जुन",
+  "confidence": "low",
+  "note": "नागार्जुन; वेब ने जनकवि-संकेत दिया, पाठ अपुष्ट"
+ },
+ "HIN-KE-0075": {
+  "answer": 1,
+  "answerText": "सुदामा पाण्डेय 'धूमिल'",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0076": {
+  "answer": 2,
+  "answerText": "शमशेर बहादुर सिंह",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0077": {
+  "answer": 0,
+  "answerText": "कबीर",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0078": {
+  "answer": 2,
+  "answerText": "श्यामनारायण पाण्डेय",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0079": {
+  "answer": 0,
+  "answerText": "राही मासूम रज़ा",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0080": {
+  "answer": 3,
+  "answerText": "फणीश्वरनाथ 'रेणु'",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0081": {
+  "answer": 1,
+  "answerText": "काशीनाथ सिंह",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0082": {
+  "answer": 1,
+  "answerText": "हजारीप्रसाद द्विवेदी",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0083": {
+  "answer": 0,
+  "answerText": "क-3, ख-1, ग-2, घ-4",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0084": {
+  "answer": 3,
+  "answerText": "बनारसीदास",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0085": {
+  "answer": 0,
+  "answerText": "ओमप्रकाश वाल्मीकि",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0086": {
+  "answer": 2,
+  "answerText": "मोहन राकेश",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0087": {
+  "answer": 3,
+  "answerText": "जगदीशचन्द्र माथुर",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0088": {
+  "answer": 1,
+  "answerText": "जयशंकर प्रसाद",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0089": {
+  "answer": 3,
+  "answerText": "हरिवंशराय श्रीवास्तव — निराला",
+  "confidence": "high",
+  "note": "हरिवंशराय श्रीवास्तव=बच्चन"
+ },
+ "HIN-KE-0090": {
+  "answer": 2,
+  "answerText": "मतिराम",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0091": {
+  "answer": 0,
+  "answerText": "क्या भूलूँ क्या याद करूँ",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0092": {
+  "answer": 2,
+  "answerText": "तुलसीराम",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0093": {
+  "answer": 0,
+  "answerText": "श्रीलाल शुक्ल",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0094": {
+  "answer": 3,
+  "answerText": "हरिशंकर परसाई",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0095": {
+  "answer": 1,
+  "answerText": "शरतचन्द्र चट्टोपाध्याय",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ },
+ "HIN-KE-0096": {
+  "answer": 1,
+  "answerText": "सिंहावलोकन",
+  "confidence": "high",
+  "note": "ज्ञान से"
+ }
+}

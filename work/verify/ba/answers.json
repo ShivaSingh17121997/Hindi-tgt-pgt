@@ -1,0 +1,662 @@
+{
+ "HIN-BA-0001": {
+  "answer": 3,
+  "answerText": "बघेली",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0002": {
+  "answer": 1,
+  "answerText": "बिहारी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0003": {
+  "answer": 2,
+  "answerText": "शौरसेनी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0004": {
+  "answer": 0,
+  "answerText": "क-2, ख-4, ग-1, घ-3",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0005": {
+  "answer": 2,
+  "answerText": "क-2, ख-1, ग-4, घ-3",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0006": {
+  "answer": 0,
+  "answerText": "भिखारी ठाकुर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0007": {
+  "answer": 3,
+  "answerText": "राहुल सांकृत्यायन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0008": {
+  "answer": 1,
+  "answerText": "मारवाड़ी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0009": {
+  "answer": 2,
+  "answerText": "रायपुर-बिलासपुर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0010": {
+  "answer": 3,
+  "answerText": "मालवी — बीकानेर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0011": {
+  "answer": 1,
+  "answerText": "'लिंग्विस्टिक सर्वे ऑफ इण्डिया'",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0012": {
+  "answer": 2,
+  "answerText": "पूर्वी हिन्दी",
+  "confidence": "low",
+  "note": "ग्रियर्सन: भीतरी समूह में पश्चिमी/पंजाबी/राजस्थानी/गुजराती/पहाड़ी, मध्यवर्ती में पूर्वी हिन्दी; 'मध्यवर्ती उपशाखा' = पूर्वी हिन्दी"
+ },
+ "HIN-BA-0013": {
+  "answer": 3,
+  "answerText": "बाहरी उपशाखा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0014": {
+  "answer": 1,
+  "answerText": "मालवी पहाड़ी उपभाषा की बोली है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0015": {
+  "answer": 1,
+  "answerText": "फर्रुखाबाद-इटावा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0016": {
+  "answer": 3,
+  "answerText": "हरियाणवी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0017": {
+  "answer": 2,
+  "answerText": "कुमाउँनी और गढ़वाली",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0018": {
+  "answer": 0,
+  "answerText": "मगही — दरभंगा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0019": {
+  "answer": 2,
+  "answerText": "22",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0020": {
+  "answer": 1,
+  "answerText": "सिन्धी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0021": {
+  "answer": 0,
+  "answerText": "मैथिली",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0022": {
+  "answer": 3,
+  "answerText": "अनुच्छेद 348 में प्राथमिक स्तर पर मातृभाषा में शिक्षा का उपबन्ध है।",
+  "confidence": "high",
+  "note": "अनु. 348 न्यायालय/विधान की भाषा; प्राथमिक शिक्षा मातृभाषा 350A"
+ },
+ "HIN-BA-0023": {
+  "answer": 1,
+  "answerText": "भाग 17",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0024": {
+  "answer": 1,
+  "answerText": "संविधान सभा ने हिन्दी को संघ की राजभाषा के रूप में स्वीकार किया",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0025": {
+  "answer": 0,
+  "answerText": "महाराष्ट्र",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0026": {
+  "answer": 3,
+  "answerText": "पालि, प्राकृत, अपभ्रंश, अवहट्ट",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0027": {
+  "answer": 1,
+  "answerText": "फ़ारसी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0028": {
+  "answer": 2,
+  "answerText": "मथुरा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0029": {
+  "answer": 3,
+  "answerText": "पश्चिमी राजस्थानी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0030": {
+  "answer": 0,
+  "answerText": "अनुच्छेद 343",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0031": {
+  "answer": 2,
+  "answerText": "नींद",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0032": {
+  "answer": 0,
+  "answerText": "घृत",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0033": {
+  "answer": 1,
+  "answerText": "गृह — गेहूँ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0034": {
+  "answer": 3,
+  "answerText": "कुम्हार",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0035": {
+  "answer": 1,
+  "answerText": "अश्रु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0036": {
+  "answer": 3,
+  "answerText": "क-3, ख-4, ग-1, घ-2",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0037": {
+  "answer": 0,
+  "answerText": "कैंची",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0038": {
+  "answer": 2,
+  "answerText": "बेगम — अंग्रेज़ी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0039": {
+  "answer": 3,
+  "answerText": "गुलाब",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0040": {
+  "answer": 0,
+  "answerText": "लालटेन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0041": {
+  "answer": 2,
+  "answerText": "रेलगाड़ी",
+  "confidence": "high",
+  "note": "रेलगाड़ी = रेल(अंग्रेज़ी)+गाड़ी(हिन्दी); रसोईघर तद्भव+तद्भव"
+ },
+ "HIN-BA-0042": {
+  "answer": 0,
+  "answerText": "संस्कृत + फ़ारसी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0043": {
+  "answer": 3,
+  "answerText": "खिड़की",
+  "confidence": "low",
+  "note": "खिड़की देशज (कुछ इसे तद्भव/अज्ञात-व्युत्पत्ति कहते हैं)"
+ },
+ "HIN-BA-0044": {
+  "answer": 2,
+  "answerText": "योगरूढ़",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0045": {
+  "answer": 0,
+  "answerText": "पेड़",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0046": {
+  "answer": 1,
+  "answerText": "योगरूढ़ शब्द वे हैं जिनके खण्डों का कोई अर्थ नहीं होता।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0047": {
+  "answer": 1,
+  "answerText": "खेत",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0048": {
+  "answer": 2,
+  "answerText": "अँधेरा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0049": {
+  "answer": 1,
+  "answerText": "वधू",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0050": {
+  "answer": 3,
+  "answerText": "मक्खी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0051": {
+  "answer": 1,
+  "answerText": "सघोष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0052": {
+  "answer": 3,
+  "answerText": "ओ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0053": {
+  "answer": 0,
+  "answerText": "आ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0054": {
+  "answer": 2,
+  "answerText": "ऊ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0055": {
+  "answer": 0,
+  "answerText": "व",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0056": {
+  "answer": 0,
+  "answerText": "प — कण्ठ्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0057": {
+  "answer": 2,
+  "answerText": "तालव्य, मूर्धन्य, दन्त्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0058": {
+  "answer": 0,
+  "answerText": "च",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0059": {
+  "answer": 2,
+  "answerText": "य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0060": {
+  "answer": 1,
+  "answerText": "क-4, ख-2, ग-1, घ-3",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0061": {
+  "answer": 2,
+  "answerText": "क, ख, स",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0062": {
+  "answer": 3,
+  "answerText": "ध",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0063": {
+  "answer": 0,
+  "answerText": "ह",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0064": {
+  "answer": 1,
+  "answerText": "अनुस्वार और विसर्ग",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0065": {
+  "answer": 2,
+  "answerText": "अंग्रेज़ी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0066": {
+  "answer": 3,
+  "answerText": "ढ़",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0067": {
+  "answer": 1,
+  "answerText": "ज् + ञ",
+  "confidence": "low",
+  "note": "लिखित रूप ज्+ञ; उच्चारण में ग्+य, पर प्रश्न 'लिखित' कहता है"
+ },
+ "HIN-BA-0068": {
+  "answer": 3,
+  "answerText": "बलाघात",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0069": {
+  "answer": 2,
+  "answerText": "'इ' और 'उ' विवृत स्वर हैं।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0070": {
+  "answer": 3,
+  "answerText": "उ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0071": {
+  "answer": 1,
+  "answerText": "ब्राह्मी, गुप्त, कुटिल, नागरी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0072": {
+  "answer": 2,
+  "answerText": "खरोष्ठी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0073": {
+  "answer": 3,
+  "answerText": "जेम्स प्रिंसेप",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0074": {
+  "answer": 0,
+  "answerText": "'रव' से",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0075": {
+  "answer": 1,
+  "answerText": "रेफ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0076": {
+  "answer": 2,
+  "answerText": "'इ' की मात्रा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0077": {
+  "answer": 3,
+  "answerText": "आचार्य नरेन्द्र देव समिति — बिहार सरकार",
+  "confidence": "high",
+  "note": "नरेन्द्र देव समिति 1947 उत्तर प्रदेश सरकार की थी; बिहार गलत"
+ },
+ "HIN-BA-0078": {
+  "answer": 1,
+  "answerText": "केन्द्रीय हिन्दी निदेशालय",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0079": {
+  "answer": 0,
+  "answerText": "1893",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0080": {
+  "answer": 0,
+  "answerText": "भारतीय अंकों का अन्तरराष्ट्रीय रूप",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0081": {
+  "answer": 3,
+  "answerText": "चन्द्रबिन्दु के स्थान पर बिन्दु (अनुस्वार-चिह्न) लगाया जाता है",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0082": {
+  "answer": 2,
+  "answerText": "संमेलन",
+  "confidence": "low",
+  "note": "संमेलन अशुद्ध, सम्मेलन मानक (म के बाद म द्वित्व); पर कुछ पुस्तकें वैकल्पिक मानती हैं"
+ },
+ "HIN-BA-0083": {
+  "answer": 0,
+  "answerText": "अनुस्वार और चन्द्रबिन्दु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0084": {
+  "answer": 3,
+  "answerText": "देवनागरी दाएँ से बाएँ लिखी जाती है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0085": {
+  "answer": 1,
+  "answerText": "ऋ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0086": {
+  "answer": 2,
+  "answerText": "पंजाबी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0087": {
+  "answer": 3,
+  "answerText": "उच्चारण-स्थान (कण्ठ से ओठों की ओर)",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0088": {
+  "answer": 0,
+  "answerText": "उच्चारण के अनुसार लेखन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0089": {
+  "answer": 2,
+  "answerText": "हलन्त",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0090": {
+  "answer": 1,
+  "answerText": "संयुक्त व्यंजन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0091": {
+  "answer": 2,
+  "answerText": "दही",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0092": {
+  "answer": 3,
+  "answerText": "वायु",
+  "confidence": "low",
+  "note": "वायु पुल्लिंग है; घी, मोती, जौ भी पुल्लिंग - कोई विकल्प स्त्रीलिंग नहीं; प्रश्न दोषपूर्ण"
+ },
+ "HIN-BA-0093": {
+  "answer": 1,
+  "answerText": "स्त्रीलिंग",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0094": {
+  "answer": 0,
+  "answerText": "भाषाओं और नदियों के नाम प्रायः पुल्लिंग होते हैं।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0095": {
+  "answer": 1,
+  "answerText": "सेठानी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0096": {
+  "answer": 2,
+  "answerText": "कवयित्री",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0097": {
+  "answer": 2,
+  "answerText": "क-4, ख-3, ग-2, घ-1",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0098": {
+  "answer": 1,
+  "answerText": "चूहा — चुहिया",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0099": {
+  "answer": 2,
+  "answerText": "साधु — साधुनी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0100": {
+  "answer": 1,
+  "answerText": "खटमल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0101": {
+  "answer": 3,
+  "answerText": "मक्खी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0102": {
+  "answer": 2,
+  "answerText": "राष्ट्रपति",
+  "confidence": "low",
+  "note": "अध्यापक/गायक/बालक के स्त्रीलिंग रूप हैं; राष्ट्रपति उभयलिंगी सर्वाधिक उपयुक्त"
+ },
+ "HIN-BA-0103": {
+  "answer": 0,
+  "answerText": "उसके प्राण निकल गए।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0104": {
+  "answer": 3,
+  "answerText": "सीता का धैर्य टूट गई।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0105": {
+  "answer": 1,
+  "answerText": "हथिनी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0106": {
+  "answer": 2,
+  "answerText": "माली",
+  "confidence": "high",
+  "note": "देवरानी, जेठानी, नौकरानी; माली-मालिन"
+ },
+ "HIN-BA-0107": {
+  "answer": 0,
+  "answerText": "वधू",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0108": {
+  "answer": 3,
+  "answerText": "भगवती",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0109": {
+  "answer": 0,
+  "answerText": "पुल्लिंग",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BA-0110": {
+  "answer": 3,
+  "answerText": "पण्डित",
+  "confidence": "high",
+  "note": ""
+ }
+}

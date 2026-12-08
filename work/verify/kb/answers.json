@@ -1,0 +1,502 @@
+{
+ "HIN-KB-0001": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0002": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0003": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0004": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "Kishkindha smallest by standard accounts"
+ },
+ "HIN-KB-0005": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "Kavitavali is Braj kavitt-savaiya, not Awadhi dohachaupai"
+ },
+ "HIN-KB-0006": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0007": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0008": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "Nandadas/Tulsi attribution"
+ },
+ "HIN-KB-0009": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0010": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0011": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0012": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0013": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0014": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0015": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0016": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0017": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0018": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "Ramayan Mahanatak (~1610) vs Hanumannatak (1623)"
+ },
+ "HIN-KB-0019": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0020": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0021": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0022": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0023": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0024": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0025": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0026": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0027": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "Dohavali is muktak"
+ },
+ "HIN-KB-0028": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0029": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0030": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0031": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "Rajendra Prasad Singh (Gitangini 1958) vs Shambhunath Singh"
+ },
+ "HIN-KB-0032": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0033": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0034": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0035": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "Dard diya hai is Neeraj's"
+ },
+ "HIN-KB-0036": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0037": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0038": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0039": {
+  "answer": 1,
+  "confidence": "low",
+  "note": "प्राणगीत unverified"
+ },
+ "HIN-KB-0040": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0041": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0042": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0043": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "Chaturbhujdas son of Kumbhandas"
+ },
+ "HIN-KB-0044": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0045": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0046": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0047": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "Option 1 and 3 differ in sc/d; correct is 2,1,4,3"
+ },
+ "HIN-KB-0048": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0049": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0050": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0051": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0052": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0053": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0054": {
+  "answer": 3,
+  "confidence": "low",
+  "note": "Rasakhan diksha Vitthalnath vs Vallabh"
+ },
+ "HIN-KB-0055": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "Sudama charit is Narottamdas"
+ },
+ "HIN-KB-0056": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0057": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0058": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0059": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0060": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0061": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0062": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "Kelimal is Haridas's"
+ },
+ "HIN-KB-0063": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0064": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0065": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "Priyapravas is Hariaudh's"
+ },
+ "HIN-KB-0066": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0067": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0068": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0069": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0070": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0071": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0072": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0073": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0074": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0075": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "Nagendra vs V.P. Mishra"
+ },
+ "HIN-KB-0076": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0077": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0078": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0079": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0080": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0081": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0082": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "विरहवारीश attributed to Bodha from memory"
+ },
+ "HIN-KB-0083": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0084": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0085": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "Chhatraprakash by Lal Kavi"
+ },
+ "HIN-KB-0086": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0087": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0088": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0089": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0090": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0091": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0092": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "Rasikpriya is rasa/nayika-bheda"
+ },
+ "HIN-KB-0093": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0094": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0095": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0096": {
+  "answer": 1,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0097": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0098": {
+  "answer": 0,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0099": {
+  "answer": 2,
+  "confidence": "high",
+  "note": "from knowledge"
+ },
+ "HIN-KB-0100": {
+  "answer": 3,
+  "confidence": "high",
+  "note": "from knowledge"
+ }
+}

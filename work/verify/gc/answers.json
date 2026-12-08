@@ -1,0 +1,662 @@
+{
+ "HIN-GC-0001": {
+  "answer": 1,
+  "answerText": "सुमित्रानन्दन पन्त",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0002": {
+  "answer": 2,
+  "answerText": "सुमित्रानन्दन पन्त — लोकायतन",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0003": {
+  "answer": 3,
+  "answerText": "नरेश मेहता, निर्मल वर्मा, कुँवर नारायण, केदारनाथ सिंह",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0004": {
+  "answer": 0,
+  "answerText": "कृष्णा सोबती ज्ञानपीठ पुरस्कार पाने वाली हिन्दी की पहली लेखिका हैं।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0005": {
+  "answer": 2,
+  "answerText": "यात्री",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0006": {
+  "answer": 2,
+  "answerText": "बालकृष्ण शर्मा — दिनकर",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0007": {
+  "answer": 3,
+  "answerText": "माखनलाल चतुर्वेदी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0008": {
+  "answer": 0,
+  "answerText": "भारतेन्दु हरिश्चन्द्र",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0009": {
+  "answer": 1,
+  "answerText": "गयाप्रसाद शुक्ल",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0010": {
+  "answer": 1,
+  "answerText": "रामनाथ सिंह",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0011": {
+  "answer": 2,
+  "answerText": "चाँद का मुँह टेढ़ा है",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0012": {
+  "answer": 3,
+  "answerText": "सुदामा पाण्डेय 'धूमिल'",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0013": {
+  "answer": 1,
+  "answerText": "A-2, B-4, C-1, D-3",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0014": {
+  "answer": 0,
+  "answerText": "विद्यापति, जायसी, बिहारी, भारतेन्दु हरिश्चन्द्र",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0015": {
+  "answer": 1,
+  "answerText": "विनोद कुमार शुक्ल",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0016": {
+  "answer": 2,
+  "answerText": "आपका बंटी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0017": {
+  "answer": 3,
+  "answerText": "चित्तकोबरा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0018": {
+  "answer": 0,
+  "answerText": "हिमतरंगिनी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0019": {
+  "answer": 3,
+  "answerText": "रामधारी सिंह 'दिनकर' को 'उर्वशी' पर साहित्य अकादमी पुरस्कार मिला।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0020": {
+  "answer": 1,
+  "answerText": "चिन्तामणि",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0021": {
+  "answer": 0,
+  "answerText": "आषाढ़ का एक दिन",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0022": {
+  "answer": 2,
+  "answerText": "अमरकान्त",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0023": {
+  "answer": 1,
+  "answerText": "नरेश मेहता",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0024": {
+  "answer": 0,
+  "answerText": "कुँवर नारायण",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0025": {
+  "answer": 3,
+  "answerText": "त्यागपत्र — भगवतीचरण वर्मा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0026": {
+  "answer": 2,
+  "answerText": "रसकलश — भिखारीदास",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0027": {
+  "answer": 3,
+  "answerText": "A-3, B-4, C-1, D-2",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0028": {
+  "answer": 2,
+  "answerText": "A-3, B-1, C-2, D-4",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0029": {
+  "answer": 2,
+  "answerText": "जगद्विनोद",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0030": {
+  "answer": 3,
+  "answerText": "छिन्नमस्ता — उषा प्रियंवदा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0031": {
+  "answer": 1,
+  "answerText": "कबीर",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0032": {
+  "answer": 3,
+  "answerText": "वृन्द",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0033": {
+  "answer": 2,
+  "answerText": "मलिक मुहम्मद जायसी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0034": {
+  "answer": 0,
+  "answerText": "रामचरितमानस",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0035": {
+  "answer": 1,
+  "answerText": "सूरदास",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0036": {
+  "answer": 2,
+  "answerText": "A-3, B-4, C-2, D-1",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0037": {
+  "answer": 2,
+  "answerText": "इन्द्र जिमि जंभ पर, बाड़व सुअंभ पर — पद्माकर",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0038": {
+  "answer": 2,
+  "answerText": "भारतेन्दु हरिश्चन्द्र",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0039": {
+  "answer": 3,
+  "answerText": "भारत दुर्दशा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0040": {
+  "answer": 1,
+  "answerText": "यशोधरा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0041": {
+  "answer": 0,
+  "answerText": "भारत-भारती",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0042": {
+  "answer": 2,
+  "answerText": "कामायनी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0043": {
+  "answer": 0,
+  "answerText": "A-3, B-4, C-1, D-2",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0044": {
+  "answer": 3,
+  "answerText": "सुमित्रानन्दन पन्त",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0045": {
+  "answer": 0,
+  "answerText": "सुमित्रानन्दन पन्त",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0046": {
+  "answer": 1,
+  "answerText": "सूर्यकान्त त्रिपाठी 'निराला'",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0047": {
+  "answer": 0,
+  "answerText": "कुकुरमुत्ता",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0048": {
+  "answer": 2,
+  "answerText": "राम की शक्ति-पूजा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0049": {
+  "answer": 3,
+  "answerText": "भारतमाता ग्रामवासिनी — जयशंकर प्रसाद",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0050": {
+  "answer": 1,
+  "answerText": "महादेवी वर्मा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0051": {
+  "answer": 1,
+  "answerText": "मधुर-मधुर मेरे दीपक जल! — सुभद्राकुमारी चौहान",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0052": {
+  "answer": 3,
+  "answerText": "चन्द्रगुप्त",
+  "confidence": "low",
+  "note": "Song sung in Prasad's Chandragupta (Cornelia); some sources attribute to Skandagupta - answer from memory"
+ },
+ "HIN-GC-0053": {
+  "answer": 2,
+  "answerText": "रामधारी सिंह 'दिनकर'",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0054": {
+  "answer": 3,
+  "answerText": "'चाह नहीं मैं सुरबाला के गहनों में गूँथा जाऊँ' मैथिलीशरण गुप्त की पंक्ति है।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0055": {
+  "answer": 2,
+  "answerText": "सुभद्राकुमारी चौहान",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0056": {
+  "answer": 3,
+  "answerText": "मधुशाला",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0057": {
+  "answer": 2,
+  "answerText": "अँधेरे में",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0058": {
+  "answer": 1,
+  "answerText": "A-2, B-4, C-3, D-1",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0059": {
+  "answer": 2,
+  "answerText": "केदारनाथ सिंह",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0060": {
+  "answer": 1,
+  "answerText": "रामचन्द्र शुक्ल",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0061": {
+  "answer": 1,
+  "answerText": "टी. गणपति शास्त्री",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0062": {
+  "answer": 2,
+  "answerText": "भास",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0063": {
+  "answer": 3,
+  "answerText": "मृच्छकटिकम्",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0064": {
+  "answer": 0,
+  "answerText": "ऊरुभङ्गम्",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0065": {
+  "answer": 3,
+  "answerText": "स्वप्नवासवदत्तम् — अग्निमित्र",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0066": {
+  "answer": 3,
+  "answerText": "माघ",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0067": {
+  "answer": 0,
+  "answerText": "A-3, B-4, C-1, D-2",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0068": {
+  "answer": 2,
+  "answerText": "A-2, B-1, C-3, D-4",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0069": {
+  "answer": 2,
+  "answerText": "रघुवंशम्",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0070": {
+  "answer": 3,
+  "answerText": "भास, कालिदास, भारवि, श्रीहर्ष",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0071": {
+  "answer": 0,
+  "answerText": "उत्तररामचरितम्",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0072": {
+  "answer": 1,
+  "answerText": "यशोवर्मा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0073": {
+  "answer": 3,
+  "answerText": "प्रकरण",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0074": {
+  "answer": 0,
+  "answerText": "नल और दमयन्ती",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0075": {
+  "answer": 2,
+  "answerText": "जयचन्द्र",
+  "confidence": "low",
+  "note": "Shriharsha under Jayachandra/Vijayachandra of Kannauj; Vijayachandra also cited"
+ },
+ "HIN-GC-0076": {
+  "answer": 1,
+  "answerText": "खण्डनखण्डखाद्यम्",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0077": {
+  "answer": 2,
+  "answerText": "दण्डी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0078": {
+  "answer": 1,
+  "answerText": "कादम्बरी",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0079": {
+  "answer": 2,
+  "answerText": "गद्यकाव्य",
+  "confidence": "low",
+  "note": "Dashakumaracharita is prose (katha-type); 'champu' not right, gadyakavya best"
+ },
+ "HIN-GC-0080": {
+  "answer": 1,
+  "answerText": "मन्दाक्रान्ता",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0081": {
+  "answer": 0,
+  "answerText": "रामगिरि",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0082": {
+  "answer": 1,
+  "answerText": "चतुर्थ",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0083": {
+  "answer": 1,
+  "answerText": "'मालविकाग्निमित्रम्' का नायक अग्निमित्र मौर्य वंश का राजा है।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0084": {
+  "answer": 2,
+  "answerText": "कुमारसम्भवम्",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0085": {
+  "answer": 3,
+  "answerText": "पाशुपतास्त्र",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0086": {
+  "answer": 1,
+  "answerText": "शिशुपालवधम्",
+  "confidence": "low",
+  "note": "Shishupalavadha ends cantos with 'Shri' (Magha) - 'shryanka'; from memory"
+ },
+ "HIN-GC-0087": {
+  "answer": 3,
+  "answerText": "मेघदूतम् — वीर",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0088": {
+  "answer": 0,
+  "answerText": "मालविकाग्निमित्रम्",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0089": {
+  "answer": 2,
+  "answerText": "माढव्य",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0090": {
+  "answer": 3,
+  "answerText": "प्रतिमानाटकम्",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0091": {
+  "answer": 1,
+  "answerText": "हर्षवर्धन",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0092": {
+  "answer": 2,
+  "answerText": "भूषणभट्ट",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0093": {
+  "answer": 1,
+  "answerText": "आख्यायिका",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0094": {
+  "answer": 3,
+  "answerText": "चन्द्रापीड",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0095": {
+  "answer": 0,
+  "answerText": "वासवदत्ता",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0096": {
+  "answer": 2,
+  "answerText": "दस उल्लासों में",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0097": {
+  "answer": 3,
+  "answerText": "मम्मट",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0098": {
+  "answer": 0,
+  "answerText": "मम्मट",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0099": {
+  "answer": 2,
+  "answerText": "छह",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0100": {
+  "answer": 1,
+  "answerText": "नाट्यशास्त्र",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0101": {
+  "answer": 3,
+  "answerText": "साहित्यदर्पण",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0102": {
+  "answer": 1,
+  "answerText": "कविराज",
+  "confidence": "low",
+  "note": "Vishvanatha styled Kaviraja (also Mahapatra/Sandhivigrahika)"
+ },
+ "HIN-GC-0103": {
+  "answer": 3,
+  "answerText": "सट्टक",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0104": {
+  "answer": 0,
+  "answerText": "काव्यमीमांसा",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0105": {
+  "answer": 1,
+  "answerText": "प्रसन्नराघवम्",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0106": {
+  "answer": 0,
+  "answerText": "बाण ने संसार के लगभग सभी विषयों का वर्णन कर दिया है",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0107": {
+  "answer": 3,
+  "answerText": "लक्ष्मणसेन",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0108": {
+  "answer": 0,
+  "answerText": "'चन्द्रालोक' के रचयिता और 'गीतगोविन्द' के रचयिता एक ही जयदेव हैं।",
+  "confidence": "low",
+  "note": "Identity of Chandraloka's Jayadeva (Piyushavarsha) with Gitagovinda's poet is disputed; statement judged false"
+ },
+ "HIN-GC-0109": {
+  "answer": 0,
+  "answerText": "कथन और कारण दोनों सत्य हैं तथा कारण, कथन की सही व्याख्या है।",
+  "confidence": "high",
+  "note": "own knowledge"
+ },
+ "HIN-GC-0110": {
+  "answer": 2,
+  "answerText": "भरतमुनि, बाणभट्ट, मम्मट, विश्वनाथ",
+  "confidence": "high",
+  "note": "own knowledge"
+ }
+}

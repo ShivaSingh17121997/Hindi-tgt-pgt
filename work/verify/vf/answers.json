@@ -1,0 +1,560 @@
+{
+ "HIN-VF-0001": {
+  "answer": 2,
+  "answerText": "वारण",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0002": {
+  "answer": 0,
+  "answerText": "नीलकण्ठ",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0003": {
+  "answer": 3,
+  "answerText": "उषा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0004": {
+  "answer": 1,
+  "answerText": "रजत",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0005": {
+  "answer": 1,
+  "answerText": "कुठार",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0006": {
+  "answer": 3,
+  "answerText": "चातक",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0007": {
+  "answer": 0,
+  "answerText": "परभृत",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0008": {
+  "answer": 2,
+  "answerText": "सरिता",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0009": {
+  "answer": 3,
+  "answerText": "तुहिन",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0010": {
+  "answer": 1,
+  "answerText": "मयूख",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0011": {
+  "answer": 2,
+  "answerText": "शारदा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0012": {
+  "answer": 0,
+  "answerText": "भवानी",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0013": {
+  "answer": 0,
+  "answerText": "दशानन",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0014": {
+  "answer": 2,
+  "answerText": "रघुनन्दन",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0015": {
+  "answer": 1,
+  "answerText": "सौमित्र",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0016": {
+  "answer": 3,
+  "answerText": "ज्योत्स्ना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0017": {
+  "answer": 2,
+  "answerText": "भूपाल",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0018": {
+  "answer": 0,
+  "answerText": "प्रदान",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0019": {
+  "answer": 3,
+  "answerText": "पतन",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0020": {
+  "answer": 1,
+  "answerText": "अनभिज्ञ",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0021": {
+  "answer": 1,
+  "answerText": "परतन्त्र",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0022": {
+  "answer": 3,
+  "answerText": "निर्गुण",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0023": {
+  "answer": 0,
+  "answerText": "अस्त",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0024": {
+  "answer": 2,
+  "answerText": "अन्धकार",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0025": {
+  "answer": 3,
+  "answerText": "निराकार",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0026": {
+  "answer": 1,
+  "answerText": "निर्जीव",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0027": {
+  "answer": 2,
+  "answerText": "निष्काम",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0028": {
+  "answer": 0,
+  "answerText": "उत्तरार्द्ध",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0029": {
+  "answer": 0,
+  "answerText": "दक्षिणायन",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0030": {
+  "answer": 2,
+  "answerText": "निर्यात",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0031": {
+  "answer": 1,
+  "answerText": "निवृत्ति",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0032": {
+  "answer": 3,
+  "answerText": "निग्रह",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0033": {
+  "answer": 2,
+  "answerText": "विकर्षण",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0034": {
+  "answer": 0,
+  "answerText": "विमुख",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0035": {
+  "answer": 3,
+  "answerText": "विधवा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0036": {
+  "answer": 1,
+  "answerText": "प्राचीन — पुरातन",
+  "confidence": "high",
+  "note": "प्राचीन-पुरातन पर्याय है, विलोम नहीं"
+ },
+ "HIN-VF-0037": {
+  "answer": 2,
+  "answerText": "भोजन — दूसरा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0038": {
+  "answer": 0,
+  "answerText": "मतलब — आधा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0039": {
+  "answer": 3,
+  "answerText": "प्रेम — विवाह",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0040": {
+  "answer": 1,
+  "answerText": "शिव — मिश्रित (दोगला)",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0041": {
+  "answer": 1,
+  "answerText": "अन्त — दुःख/निराशा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0042": {
+  "answer": 3,
+  "answerText": "इलाज — दुराचार/अनुचित व्यवहार",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0043": {
+  "answer": 0,
+  "answerText": "बैठने की वस्तु — निकट",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0044": {
+  "answer": 2,
+  "answerText": "गहना — परदा/ढक्कन",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0045": {
+  "answer": 3,
+  "answerText": "स्थिर — छलरहित",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0046": {
+  "answer": 1,
+  "answerText": "भौंरा — सखी",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0047": {
+  "answer": 2,
+  "answerText": "अभूतपूर्व",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0048": {
+  "answer": 0,
+  "answerText": "वाचाल",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0049": {
+  "answer": 0,
+  "answerText": "अकिंचन",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0050": {
+  "answer": 2,
+  "answerText": "अनुपम",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0051": {
+  "answer": 1,
+  "answerText": "अकथनीय",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0052": {
+  "answer": 3,
+  "answerText": "प्रोषितपतिका",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0053": {
+  "answer": 2,
+  "answerText": "शरणागत",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0054": {
+  "answer": 0,
+  "answerText": "अप्रत्याशित",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0055": {
+  "answer": 3,
+  "answerText": "अद्वितीय",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0056": {
+  "answer": 1,
+  "answerText": "स्वयंभू",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0057": {
+  "answer": 1,
+  "answerText": "श्रव्य",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0058": {
+  "answer": 3,
+  "answerText": "अधमर्ण",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0059": {
+  "answer": 0,
+  "answerText": "परोक्ष",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0060": {
+  "answer": 2,
+  "answerText": "वन्ध्या",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0061": {
+  "answer": 3,
+  "answerText": "स्थितप्रज्ञ",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0062": {
+  "answer": 1,
+  "answerText": "अविस्मरणीय",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0063": {
+  "answer": 2,
+  "answerText": "गगनचुम्बी",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0064": {
+  "answer": 0,
+  "answerText": "पीछे चलने वाला — अग्रगामी",
+  "confidence": "high",
+  "note": "पीछे चलने वाला = अनुगामी"
+ },
+ "HIN-VF-0065": {
+  "answer": 0,
+  "answerText": "एक बार धोखा खाने वाला हर बात में सावधान रहता है",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0066": {
+  "answer": 2,
+  "answerText": "संयोग से अचानक अनायास लाभ हो जाना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0067": {
+  "answer": 1,
+  "answerText": "दोनों ओर संकट होना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0068": {
+  "answer": 3,
+  "answerText": "बुरे काम में लगने से कलंक अवश्य लगता है",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0069": {
+  "answer": 2,
+  "answerText": "होनहार व्यक्ति के लक्षण बचपन में ही दिखने लगते हैं",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0070": {
+  "answer": 0,
+  "answerText": "असम्भव शर्त लगाकर काम टाल देना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0071": {
+  "answer": 3,
+  "answerText": "बड़ा काम छिपाकर नहीं किया जा सकता",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0072": {
+  "answer": 1,
+  "answerText": "जिसने जैसा देखा है वह सबको वैसा ही समझता है",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0073": {
+  "answer": 1,
+  "answerText": "जिसका विनाश निश्चित है वह कब तक बचेगा",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0074": {
+  "answer": 3,
+  "answerText": "सब धान बाईस पसेरी — कम मूल्य की वस्तु का अधिक मूल्य",
+  "confidence": "high",
+  "note": "सब धान बाईस पसेरी = गुण-अवगुण का भेद न करना"
+ },
+ "HIN-VF-0075": {
+  "answer": 2,
+  "answerText": "निर्धन, खाली हाथ",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0076": {
+  "answer": 0,
+  "answerText": "सामने आने से बचना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0077": {
+  "answer": 3,
+  "answerText": "सतर्क हो जाना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0078": {
+  "answer": 1,
+  "answerText": "बहुत तंग करना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0079": {
+  "answer": 1,
+  "answerText": "मूर्ख व्यक्ति",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0080": {
+  "answer": 3,
+  "answerText": "तैयार हो जाना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0081": {
+  "answer": 0,
+  "answerText": "शाबाशी देना, प्रोत्साहित करना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0082": {
+  "answer": 2,
+  "answerText": "भाग जाना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0083": {
+  "answer": 3,
+  "answerText": "सन्तोष होना, शान्ति मिलना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0084": {
+  "answer": 1,
+  "answerText": "ईर्ष्या से जलना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0085": {
+  "answer": 2,
+  "answerText": "कुछ भी हानि न होना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0086": {
+  "answer": 0,
+  "answerText": "अचानक भारी विपत्ति आना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0087": {
+  "answer": 0,
+  "answerText": "जान की परवाह किए बिना तैयार होना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0088": {
+  "answer": 2,
+  "answerText": "आमने-सामने दृष्टि मिलना (प्रेम होना)",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0089": {
+  "answer": 1,
+  "answerText": "शोभा बहुत बढ़ाना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0090": {
+  "answer": 3,
+  "answerText": "बहुत प्रसन्न होना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0091": {
+  "answer": 2,
+  "answerText": "परिणाम में कोई परिवर्तन न होना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0092": {
+  "answer": 0,
+  "answerText": "बढ़ा-चढ़ाकर कहना",
+  "confidence": "high",
+  "note": "standard"
+ },
+ "HIN-VF-0093": {
+  "answer": 3,
+  "answerText": "कान पर जूँ न रेंगना — बहुत सतर्क होना",
+  "confidence": "high",
+  "note": "कान पर जूँ न रेंगना = कोई असर न होना"
+ }
+}

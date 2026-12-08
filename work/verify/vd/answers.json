@@ -1,0 +1,902 @@
+{
+ "HIN-VC-0001": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0002": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0003": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0004": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0005": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0006": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0007": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0008": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0009": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0010": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0011": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0012": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0013": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0014": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0015": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0016": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0017": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0018": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0019": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0020": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0021": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0022": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0023": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0024": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0025": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0026": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0027": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0028": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0029": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0030": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0031": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0032": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0033": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0034": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0035": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0036": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0037": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0038": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0039": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0040": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0041": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0042": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0043": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0044": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0045": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0046": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0047": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0048": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "उपमेय-उपमान परस्पर सम्बद्ध (विलोम नहीं, तकनीकी रूप से); अन्य विकल्प और भी कमज़ोर, इसलिए उपमान।"
+ },
+ "HIN-VC-0049": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0050": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0051": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0052": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0053": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0054": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0055": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0056": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0057": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0058": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0059": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0060": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0061": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0062": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0063": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0064": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0065": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0066": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0067": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0068": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0069": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0070": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0071": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0072": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0073": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0074": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0075": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0076": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0077": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0078": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0079": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0080": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0081": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0082": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0083": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0084": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0085": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0086": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0087": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0088": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0089": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0090": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "'अगम्य' और 'दुर्गम' (कठिनाई से पहुँचने योग्य) में से अगम्य; 'अगोचर' इन्द्रियों से परे - सामान्यतः अगम्य मान्य।"
+ },
+ "HIN-VC-0091": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0092": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0093": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0094": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0095": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0096": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0097": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0098": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0099": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0100": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0101": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0102": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0103": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0104": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0105": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0106": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0107": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0108": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0109": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VC-0110": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0001": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0002": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0003": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0004": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0005": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0006": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0007": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0008": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0009": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0010": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0011": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0012": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0013": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0014": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0015": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0016": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0017": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0018": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0019": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0020": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0021": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0022": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0023": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0024": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0025": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0026": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0027": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0028": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0029": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0030": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0031": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0032": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0033": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0034": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0035": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0036": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0037": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0038": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0039": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0040": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0041": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0042": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0043": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0044": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0045": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0046": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0047": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0048": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0049": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0050": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0051": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0052": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0053": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "कर = हाथ, किरण, टैक्स, सूँड; कमल नहीं (कमल के लिए 'कर' नहीं, 'करज' आदि)।"
+ },
+ "HIN-VD-0054": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0055": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0056": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0057": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0058": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0059": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0060": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0061": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0062": {
+  "answer": 2,
+  "confidence": "low",
+  "note": "द्विज = ब्राह्मण, पक्षी, दाँत, चन्द्रमा; 'सर्प' कुछ कोशों में भी मिलता है, पर परीक्षा-सूची में प्रायः नहीं; 'सर्प' चुना, कमज़ोर।"
+ },
+ "HIN-VD-0063": {
+  "answer": 0,
+  "confidence": "low",
+  "note": "हरि के अर्थों में कमल सामान्य सूची में नहीं; शेष (विष्णु, सिंह, बन्दर) मान्य।"
+ },
+ "HIN-VD-0064": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0065": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0066": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0067": {
+  "answer": 2,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0068": {
+  "answer": 3,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0069": {
+  "answer": 0,
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VD-0070": {
+  "answer": 1,
+  "confidence": "high",
+  "note": ""
+ }
+}

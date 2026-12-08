@@ -1,0 +1,548 @@
+{
+ "HIN-BB-0001": {
+  "answer": 1,
+  "answerText": "लखनऊ-फैजाबाद (अवध)",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0002": {
+  "answer": 3,
+  "answerText": "भोजपुर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0003": {
+  "answer": 0,
+  "answerText": "तिरहुता (मिथिलाक्षर)",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0004": {
+  "answer": 2,
+  "answerText": "पूर्वी पहाड़ी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0005": {
+  "answer": 2,
+  "answerText": "पौड़ी-टिहरी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0006": {
+  "answer": 0,
+  "answerText": "रोहतक-हिसार-करनाल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0007": {
+  "answer": 3,
+  "answerText": "मेरठ-सहारनपुर (दिल्ली के आसपास)",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0008": {
+  "answer": 1,
+  "answerText": "धीरेन्द्र वर्मा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0009": {
+  "answer": 1,
+  "answerText": "डोगरी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0010": {
+  "answer": 3,
+  "answerText": "अनुच्छेद 344",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0011": {
+  "answer": 0,
+  "answerText": "1963",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0012": {
+  "answer": 2,
+  "answerText": "गुजरात",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0013": {
+  "answer": 2,
+  "answerText": "10 जनवरी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0014": {
+  "answer": 0,
+  "answerText": "मराठी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0015": {
+  "answer": 3,
+  "answerText": "भोजपुरी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0016": {
+  "answer": 1,
+  "answerText": "भारोपीय",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0017": {
+  "answer": 1,
+  "answerText": "मूर्धन्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0018": {
+  "answer": 3,
+  "answerText": "कण्ठोष्ठ्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0019": {
+  "answer": 0,
+  "answerText": "त",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0020": {
+  "answer": 2,
+  "answerText": "क् + ष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0021": {
+  "answer": 2,
+  "answerText": "25",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0022": {
+  "answer": 0,
+  "answerText": "ल",
+  "confidence": "low",
+  "note": "ल को कुछ ग्रन्थ दन्त्य/वर्त्स्य मानते हैं; ल तालव्य नहीं, सबसे उपयुक्त"
+ },
+ "HIN-BB-0023": {
+  "answer": 3,
+  "answerText": "श, ष, स, ह",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0024": {
+  "answer": 1,
+  "answerText": "ब्राह्मी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0025": {
+  "answer": 1,
+  "answerText": "कश्मीर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0026": {
+  "answer": 3,
+  "answerText": "गुजराती",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0027": {
+  "answer": 0,
+  "answerText": "फ़ारसी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0028": {
+  "answer": 2,
+  "answerText": "नुक्ता",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0029": {
+  "answer": 2,
+  "answerText": "द् + ध",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0030": {
+  "answer": 0,
+  "answerText": "ड़",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0031": {
+  "answer": 3,
+  "answerText": "ग्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0032": {
+  "answer": 1,
+  "answerText": "गुरुमुखी — गुजराती",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0033": {
+  "answer": 1,
+  "answerText": "हस्ती — हाथ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0034": {
+  "answer": 3,
+  "answerText": "आराम",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0035": {
+  "answer": 0,
+  "answerText": "अलमारी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0036": {
+  "answer": 2,
+  "answerText": "जापानी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0037": {
+  "answer": 2,
+  "answerText": "टिकटघर",
+  "confidence": "low",
+  "note": "संकर = भिन्न स्रोत के मेल; टिकट(अंग्रेज़ी)+घर; पुस्तकालय भी विवाद-योग्य"
+ },
+ "HIN-BB-0038": {
+  "answer": 0,
+  "answerText": "योगरूढ़",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0039": {
+  "answer": 3,
+  "answerText": "चमड़ा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0040": {
+  "answer": 1,
+  "answerText": "आत्मा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0041": {
+  "answer": 1,
+  "answerText": "तारीख़",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0042": {
+  "answer": 3,
+  "answerText": "ब्रह्मपुत्र",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0043": {
+  "answer": 0,
+  "answerText": "चाँदी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0044": {
+  "answer": 2,
+  "answerText": "घबराहट",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0045": {
+  "answer": 2,
+  "answerText": "दात्री",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0046": {
+  "answer": 0,
+  "answerText": "सोहन ने पूरी कहानी सुना दिया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0047": {
+  "answer": 3,
+  "answerText": "नाशपाती",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0048": {
+  "answer": 1,
+  "answerText": "होश",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0049": {
+  "answer": 1,
+  "answerText": "बहुएँ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0050": {
+  "answer": 3,
+  "answerText": "साधु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0051": {
+  "answer": 0,
+  "answerText": "आजकल लोग बहुत व्यस्त है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0052": {
+  "answer": 2,
+  "answerText": "वस्तुएँ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0053": {
+  "answer": 2,
+  "answerText": "करण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0054": {
+  "answer": 0,
+  "answerText": "कर्म",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0055": {
+  "answer": 3,
+  "answerText": "सम्बन्ध",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0056": {
+  "answer": 1,
+  "answerText": "अधिकरण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0057": {
+  "answer": 1,
+  "answerText": "रमा ने स्कूल गई।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0058": {
+  "answer": 3,
+  "answerText": "अपादान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0059": {
+  "answer": 0,
+  "answerText": "को, के लिए",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0060": {
+  "answer": 2,
+  "answerText": "अपादान — षष्ठी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0061": {
+  "answer": 2,
+  "answerText": "अपादान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0062": {
+  "answer": 0,
+  "answerText": "सेना",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0063": {
+  "answer": 3,
+  "answerText": "तेल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0064": {
+  "answer": 1,
+  "answerText": "बुढ़ापा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0065": {
+  "answer": 1,
+  "answerText": "तू",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0066": {
+  "answer": 3,
+  "answerText": "कुछ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0067": {
+  "answer": 0,
+  "answerText": "पर्वत",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0068": {
+  "answer": 2,
+  "answerText": "संज्ञा के स्थान पर प्रयुक्त होना",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0069": {
+  "answer": 2,
+  "answerText": "प्रश्नवाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0070": {
+  "answer": 0,
+  "answerText": "तीन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0071": {
+  "answer": 3,
+  "answerText": "स्वयं",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0072": {
+  "answer": 1,
+  "answerText": "सामान्य भविष्यत्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0073": {
+  "answer": 1,
+  "answerText": "सामान्य भूत",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0074": {
+  "answer": 3,
+  "answerText": "-गा, -गे, -गी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0075": {
+  "answer": 0,
+  "answerText": "छह",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0076": {
+  "answer": 2,
+  "answerText": "सामान्य वर्तमान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0077": {
+  "answer": 2,
+  "answerText": "सीता गीत गाती है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0078": {
+  "answer": 0,
+  "answerText": "दिलवाना",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0079": {
+  "answer": 3,
+  "answerText": "बतियाना",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0080": {
+  "answer": 1,
+  "answerText": "आरम्भबोधक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0081": {
+  "answer": 1,
+  "answerText": "अनिश्चित परिमाणवाचक",
+  "confidence": "low",
+  "note": "थोड़ा परिमाणवाचक अनिश्चित; सही"
+ },
+ "HIN-BB-0082": {
+  "answer": 3,
+  "answerText": "क्रमवाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0083": {
+  "answer": 0,
+  "answerText": "उत्तमावस्था",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0084": {
+  "answer": 2,
+  "answerText": "रहा है",
+  "confidence": "low",
+  "note": "सहायक क्रिया तकनीकी रूप से \"है\"/\"रहा\" अलग; \"रहा है\" निकटतम"
+ },
+ "HIN-BB-0085": {
+  "answer": 2,
+  "answerText": "रीतिवाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0086": {
+  "answer": 0,
+  "answerText": "स्थानवाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0087": {
+  "answer": 3,
+  "answerText": "अल्प विराम",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0088": {
+  "answer": 1,
+  "answerText": "दोहरे उद्धरण चिह्न",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0089": {
+  "answer": 1,
+  "answerText": "उप विराम",
+  "confidence": "low",
+  "note": "\":\" को कुछ पुस्तकें विवरण/अपूर्ण विराम कहती हैं; उप विराम सर्वमान्य"
+ },
+ "HIN-BB-0090": {
+  "answer": 3,
+  "answerText": "उसे रोक लो, जाने मत दो।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-BB-0091": {
+  "answer": 0,
+  "answerText": "आप कहाँ जा रहे हैं",
+  "confidence": "high",
+  "note": ""
+ }
+}

@@ -1,0 +1,710 @@
+{
+ "HIN-SC-0001": {
+  "answer": 1,
+  "answerText": "शूद्रक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0002": {
+  "answer": 3,
+  "answerText": "विशाखदत्त",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0003": {
+  "answer": 0,
+  "answerText": "सात",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0004": {
+  "answer": 2,
+  "answerText": "राम का राज्याभिषेक के बाद का जीवन, सीता-निर्वासन और पुनर्मिलन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0005": {
+  "answer": 2,
+  "answerText": "पाँच",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0006": {
+  "answer": 0,
+  "answerText": "कुबेर ने",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0007": {
+  "answer": 3,
+  "answerText": "विष्णुशर्मा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0008": {
+  "answer": 1,
+  "answerText": "नारायण पण्डित",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0009": {
+  "answer": 3,
+  "answerText": "सोमदेव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0010": {
+  "answer": 0,
+  "answerText": "रविकीर्ति",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0011": {
+  "answer": 2,
+  "answerText": "श्रीहर्ष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0012": {
+  "answer": 2,
+  "answerText": "चारुदत्तम्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0013": {
+  "answer": 0,
+  "answerText": "वनपर्व",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0014": {
+  "answer": 3,
+  "answerText": "व्यङ्ग्यार्थ वाच्यार्थ से अधिक चमत्कारपूर्ण (प्रधान) हो",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0015": {
+  "answer": 1,
+  "answerText": "तैंतीस",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0016": {
+  "answer": 1,
+  "answerText": "दस",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0017": {
+  "answer": 0,
+  "answerText": "वात्सल्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0018": {
+  "answer": 2,
+  "answerText": "महानाटक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0019": {
+  "answer": 2,
+  "answerText": "अवन्तिसुन्दरी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0020": {
+  "answer": 0,
+  "answerText": "पद्मावती",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0021": {
+  "answer": 3,
+  "answerText": "गीतगोविन्द",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0022": {
+  "answer": 1,
+  "answerText": "चित्रभानु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0023": {
+  "answer": 1,
+  "answerText": "पो + अनः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0024": {
+  "answer": 3,
+  "answerText": "गै + अकः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0025": {
+  "answer": 2,
+  "answerText": "रवि + इन्द्रः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0026": {
+  "answer": 2,
+  "answerText": "सुध्युपास्यः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0027": {
+  "answer": 0,
+  "answerText": "दीर्घ सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0028": {
+  "answer": 3,
+  "answerText": "अयादि सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0029": {
+  "answer": 1,
+  "answerText": "पूर्वरूप सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0030": {
+  "answer": 1,
+  "answerText": "अमी + ईशाः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0031": {
+  "answer": 3,
+  "answerText": "दिग्गजः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0032": {
+  "answer": 0,
+  "answerText": "सज्जनः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0033": {
+  "answer": 2,
+  "answerText": "अब्जम्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0034": {
+  "answer": 0,
+  "answerText": "अजन्तः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0035": {
+  "answer": 3,
+  "answerText": "सुबन्तः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0036": {
+  "answer": 1,
+  "answerText": "तच्च",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0037": {
+  "answer": 1,
+  "answerText": "जगत् + ईशः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0038": {
+  "answer": 3,
+  "answerText": "जश्त्व",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0039": {
+  "answer": 0,
+  "answerText": "उद्योगः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0040": {
+  "answer": 2,
+  "answerText": "श्चुत्व",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0041": {
+  "answer": 0,
+  "answerText": "मनोरथः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0042": {
+  "answer": 3,
+  "answerText": "विसर्ग का श्",
+  "confidence": "low",
+  "note": "Visarga becomes श् (निश्चलः, via स् then श्चुत्व); option स् also defensible as intermediate step"
+ },
+ "HIN-SC-0043": {
+  "answer": 1,
+  "answerText": "पयोधरः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0044": {
+  "answer": 1,
+  "answerText": "बालोऽयम्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0045": {
+  "answer": 3,
+  "answerText": "सूर्य उदेति",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0046": {
+  "answer": 0,
+  "answerText": "बहुव्रीहि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0047": {
+  "answer": 2,
+  "answerText": "बहुव्रीहि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0048": {
+  "answer": 2,
+  "answerText": "द्विगु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0049": {
+  "answer": 3,
+  "answerText": "अव्ययीभाव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0050": {
+  "answer": 1,
+  "answerText": "षष्ठी तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0051": {
+  "answer": 1,
+  "answerText": "कर्मधारय",
+  "confidence": "low",
+  "note": "मुखचन्द्रः is रूपक कर्मधारय (मुखम् एव चन्द्रः); the given vigraha would give चन्द्रमुखम् - stem/vigraha mismatch, कर्मधारय still the only fit"
+ },
+ "HIN-SC-0052": {
+  "answer": 3,
+  "answerText": "तृतीया तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0053": {
+  "answer": 0,
+  "answerText": "द्वितीया तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0054": {
+  "answer": 2,
+  "answerText": "अव्ययीभाव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0055": {
+  "answer": 2,
+  "answerText": "उपपद तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0056": {
+  "answer": 0,
+  "answerText": "भावलक्षण (सति) सप्तमी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0057": {
+  "answer": 1,
+  "answerText": "तृतीया",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0058": {
+  "answer": 1,
+  "answerText": "तृतीया अथवा षष्ठी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0059": {
+  "answer": 3,
+  "answerText": "अपादान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0060": {
+  "answer": 0,
+  "answerText": "करण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0061": {
+  "answer": 2,
+  "answerText": "सम्बन्ध (जो कारक नहीं है)",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0062": {
+  "answer": 2,
+  "answerText": "अनभिहित कर्ता होने से",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0063": {
+  "answer": 0,
+  "answerText": "सप्तमी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0064": {
+  "answer": 3,
+  "answerText": "अपादान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0065": {
+  "answer": 1,
+  "answerText": "सः पुस्तकं पठति।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0066": {
+  "answer": 3,
+  "answerText": "युवां फलं खादथः।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0067": {
+  "answer": 0,
+  "answerText": "अहं श्वः विद्यालयं गमिष्यामि।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0068": {
+  "answer": 2,
+  "answerText": "छात्रः गुरुं प्रश्नं पृच्छति।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0069": {
+  "answer": 2,
+  "answerText": "नद्यां जलम् अस्ति।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0070": {
+  "answer": 0,
+  "answerText": "ते बालिके पठतः।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0071": {
+  "answer": 3,
+  "answerText": "अहं सदा सत्यं वदामि।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0072": {
+  "answer": 1,
+  "answerText": "भवान् कुत्र वसति?",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0073": {
+  "answer": 3,
+  "answerText": "फलेभ्यः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0074": {
+  "answer": 0,
+  "answerText": "लतया",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0075": {
+  "answer": 2,
+  "answerText": "मतीः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0076": {
+  "answer": 2,
+  "answerText": "भानवः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0077": {
+  "answer": 0,
+  "answerText": "मात्रा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0078": {
+  "answer": 3,
+  "answerText": "तस्मै",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0079": {
+  "answer": 1,
+  "answerText": "केन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0080": {
+  "answer": 1,
+  "answerText": "युष्माभिः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0081": {
+  "answer": 0,
+  "answerText": "आत्मानः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0082": {
+  "answer": 2,
+  "answerText": "आत्मनि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0083": {
+  "answer": 2,
+  "answerText": "षष्ठी तथा सप्तमी द्विवचन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0084": {
+  "answer": 0,
+  "answerText": "जगद्भ्याम्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0085": {
+  "answer": 3,
+  "answerText": "सरिता",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0086": {
+  "answer": 1,
+  "answerText": "सरिताम्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0087": {
+  "answer": 1,
+  "answerText": "हे बालक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0088": {
+  "answer": 3,
+  "answerText": "हरौ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0089": {
+  "answer": 2,
+  "answerText": "अस्माभिः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0090": {
+  "answer": 2,
+  "answerText": "त्वया",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0091": {
+  "answer": 0,
+  "answerText": "अभवत्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0092": {
+  "answer": 3,
+  "answerText": "अगच्छः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0093": {
+  "answer": 1,
+  "answerText": "पठेतम्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0094": {
+  "answer": 1,
+  "answerText": "लिखावः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0095": {
+  "answer": 3,
+  "answerText": "करोषि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0096": {
+  "answer": 0,
+  "answerText": "अपश्यः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0097": {
+  "answer": 2,
+  "answerText": "भविष्यति",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0098": {
+  "answer": 0,
+  "answerText": "पिबतः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0099": {
+  "answer": 3,
+  "answerText": "लट्, मध्यम पुरुष, बहुवचन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0100": {
+  "answer": 1,
+  "answerText": "स्थास्यति",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0101": {
+  "answer": 1,
+  "answerText": "पिबथ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0102": {
+  "answer": 3,
+  "answerText": "अगच्छत्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0103": {
+  "answer": 0,
+  "answerText": "गच्छाम",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0104": {
+  "answer": 2,
+  "answerText": "पठेयम्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0105": {
+  "answer": 0,
+  "answerText": "हर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0106": {
+  "answer": 3,
+  "answerText": "अहरः",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0107": {
+  "answer": 1,
+  "answerText": "विधिलिङ्, प्रथम पुरुष, द्विवचन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0108": {
+  "answer": 1,
+  "answerText": "लङ्, प्रथम पुरुष, द्विवचन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0109": {
+  "answer": 3,
+  "answerText": "पठित्वा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0110": {
+  "answer": 0,
+  "answerText": "ल्यप्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0111": {
+  "answer": 2,
+  "answerText": "त्व",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0112": {
+  "answer": 2,
+  "answerText": "ल्युट्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0113": {
+  "answer": 3,
+  "answerText": "घञ्",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0114": {
+  "answer": 1,
+  "answerText": "विनाश",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0115": {
+  "answer": 1,
+  "answerText": "भ्रमण/क्रीड़ा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0116": {
+  "answer": 3,
+  "answerText": "उत्तिष्ठति",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0117": {
+  "answer": 0,
+  "answerText": "क्त",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-SC-0118": {
+  "answer": 2,
+  "answerText": "पश्यन्",
+  "confidence": "high",
+  "note": ""
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "generatedFrom": [
+  "UP TGT 2021 हिन्दी (TG-02 सीरीज़ D), the 107 scored questions inside the 2026 TGT syllabus"
+ ],
+ "questions": 107,
+ "units": {
+  "hindi": {
+   "tgt-itihas": 0.308,
+   "tgt-gadya": 0.224,
+   "tgt-kavyashastra": 0.093,
+   "tgt-bhasha": 0.103,
+   "tgt-vyakaran": 0.131,
+   "tgt-sanskrit": 0.14
+  }
+ },
+ "difficulty": {
+  "hindi": {
+   "easy": 23,
+   "medium": 43,
+   "hard": 41,
+   "n": 107
+  }
+ },
+ "multiShare": {
+  "hindi": 0.065
+ },
+ "types": {
+  "hindi": {
+   "factual": 22,
+   "kavi-rachna": 15,
+   "pankti-kavi": 9,
+   "skt-kavi": 6,
+   "sukti-lekhak": 4,
+   "ras": 3,
+   "samas": 3,
+   "dhvani": 3,
+   "match": 3,
+   "shabd-srot": 3,
+   "paryayvachi": 3,
+   "alankar": 3,
+   "boli": 2,
+   "patra": 2,
+   "skt-shabdrup": 2,
+   "statement": 2,
+   "chronology": 2,
+   "vidha": 2,
+   "chhand": 2,
+   "ling": 2,
+   "skt-sandhi": 2,
+   "ek-shabd": 2,
+   "skt-karak": 1,
+   "skt-anuvad": 1,
+   "muhavara": 1,
+   "skt-dhaturup": 1,
+   "sandhi": 1,
+   "vartani": 1,
+   "kavya-guna": 1,
+   "kaal-pravritti": 1,
+   "kavya-dosh": 1,
+   "karak": 1
+  }
+ }
+}

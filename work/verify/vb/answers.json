@@ -1,0 +1,602 @@
+{
+ "HIN-VB-0001": {
+  "answer": 1,
+  "answerText": "उज्ज्वल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0002": {
+  "answer": 3,
+  "answerText": "कवयित्री",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0003": {
+  "answer": 0,
+  "answerText": "आशीर्वाद",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0004": {
+  "answer": 2,
+  "answerText": "संन्यासी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0005": {
+  "answer": 2,
+  "answerText": "ज्योत्स्ना",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0006": {
+  "answer": 1,
+  "answerText": "द्वन्द्व",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0007": {
+  "answer": 3,
+  "answerText": "अनुगृहीत",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0008": {
+  "answer": 0,
+  "answerText": "श्मशान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0009": {
+  "answer": 2,
+  "answerText": "ब्राह्मण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0010": {
+  "answer": 3,
+  "answerText": "चिह्न",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0011": {
+  "answer": 1,
+  "answerText": "अन्तर्धान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0012": {
+  "answer": 2,
+  "answerText": "सम्राज्ञी",
+  "confidence": "low",
+  "note": "साम्राज्ञी और सम्राज्ञी दोनों कोशसम्मत; मैंने सम्राज्ञी चुना, दोनों सम्भव"
+ },
+ "HIN-VB-0013": {
+  "answer": 0,
+  "answerText": "मुहूर्त",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0014": {
+  "answer": 3,
+  "answerText": "इकट्ठा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0015": {
+  "answer": 1,
+  "answerText": "अन्त्याक्षरी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0016": {
+  "answer": 0,
+  "answerText": "शृंगार",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0017": {
+  "answer": 2,
+  "answerText": "प्रामाणिक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0018": {
+  "answer": 1,
+  "answerText": "ऐतिहासिक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0019": {
+  "answer": 3,
+  "answerText": "निरपराध",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0020": {
+  "answer": 0,
+  "answerText": "निरिक्षण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0021": {
+  "answer": 2,
+  "answerText": "दृष्टी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0022": {
+  "answer": 2,
+  "answerText": "स्वास्थ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0023": {
+  "answer": 1,
+  "answerText": "बहीष्कार",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0024": {
+  "answer": 3,
+  "answerText": "शुश्रूषा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0025": {
+  "answer": 2,
+  "answerText": "आर्द्र",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0026": {
+  "answer": 0,
+  "answerText": "सौन्दर्य",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0027": {
+  "answer": 2,
+  "answerText": "उद्घाटन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0028": {
+  "answer": 0,
+  "answerText": "ईर्ष्या",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0029": {
+  "answer": 3,
+  "answerText": "प्रदर्शनी",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0030": {
+  "answer": 1,
+  "answerText": "हँसना",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0031": {
+  "answer": 2,
+  "answerText": "हमारे विद्यालय में कल वार्षिकोत्सव मनाया गया।",
+  "confidence": "low",
+  "note": "'सज्जन पुरुष' पर कुछ व्याकरणकार पुनरुक्ति मान सकते हैं; शेष तीन में स्पष्ट दोष है"
+ },
+ "HIN-VB-0032": {
+  "answer": 3,
+  "answerText": "उस मेले में लगभग पाँच सौ लोग आए।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0033": {
+  "answer": 1,
+  "answerText": "मुझे आज दिल्ली जाना है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0034": {
+  "answer": 3,
+  "answerText": "वह मुझसे बड़ा है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0035": {
+  "answer": 2,
+  "answerText": "आज की सभा में बहुत भीड़ थी।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0036": {
+  "answer": 1,
+  "answerText": "उसने अनेकों पुस्तकें पढ़ीं।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0037": {
+  "answer": 0,
+  "answerText": "राम श्याम से अधिक बुद्धिमान है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0038": {
+  "answer": 3,
+  "answerText": "ज्यों ही मैं स्टेशन पहुँचा, त्यों ही गाड़ी चल पड़ी।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0039": {
+  "answer": 2,
+  "answerText": "राम खाना खाकर सो गया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0040": {
+  "answer": 3,
+  "answerText": "मोहन ने रोटी खाया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0041": {
+  "answer": 1,
+  "answerText": "राम और सीता वन को गए।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0042": {
+  "answer": 0,
+  "answerText": "मैं अपना काम स्वयं करता हूँ।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0043": {
+  "answer": 0,
+  "answerText": "प्रधानाचार्य जी कल विद्यालय आएगा।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0044": {
+  "answer": 3,
+  "answerText": "मेरी आँखों में आँसू आ गए।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0045": {
+  "answer": 2,
+  "answerText": "माँ ने बच्चे को दूध पिलाया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0046": {
+  "answer": 0,
+  "answerText": "उसने पानी का एक गिलास माँगा।",
+  "confidence": "low",
+  "note": "'वह एक सोने की अँगूठी लाया' भी प्रचलित/स्वीकार्य है; 'पानी का एक गिलास' मानक क्रम"
+ },
+ "HIN-VB-0047": {
+  "answer": 0,
+  "answerText": "पेड़ पर चिड़ियाँ चहचहा रही हैं।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0048": {
+  "answer": 2,
+  "answerText": "कल मेरा परीक्षा है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0049": {
+  "answer": 3,
+  "answerText": "प्रत्येक छात्र को पुस्तक मिलेगी।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0050": {
+  "answer": 1,
+  "answerText": "यदि तुम परिश्रम करते तो अवश्य सफल होते।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0051": {
+  "answer": 1,
+  "answerText": "सारे देश में दीपावली मनाई गई।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0052": {
+  "answer": 2,
+  "answerText": "पुलिस ने चोर पकड़ा गया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0053": {
+  "answer": 0,
+  "answerText": "मैं आपको प्रार्थना करता हूँ।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0054": {
+  "answer": 2,
+  "answerText": "अध्यापक ने मुझसे कहा कि ध्यान से पढ़ो।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0055": {
+  "answer": 0,
+  "answerText": "मैं इस उत्सव में सपरिवार आऊँगा।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0056": {
+  "answer": 1,
+  "answerText": "पुनरुक्ति (एक अर्थ के दो शब्द)",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0057": {
+  "answer": 3,
+  "answerText": "आप कहाँ से आ रहे हैं?",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0058": {
+  "answer": 2,
+  "answerText": "मैं कल विद्यालय मत जाऊँगा।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0059": {
+  "answer": 1,
+  "answerText": "वह मेले से खिलौने लाया।",
+  "confidence": "low",
+  "note": "मूल वाक्य 'उसने ...खिलौने लाए' स्वयं शुद्ध है; विकल्प 'वह ... लाया' भी शुद्ध है; प्रश्न त्रुटिपूर्ण-सा"
+ },
+ "HIN-VB-0060": {
+  "answer": 1,
+  "answerText": "मोहन या उसकी बहन कल आएगी।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0061": {
+  "answer": 0,
+  "answerText": "बच्चा हँसता है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0062": {
+  "answer": 1,
+  "answerText": "अध्यापक ने छात्रों को हिन्दी पढ़ाई।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0063": {
+  "answer": 2,
+  "answerText": "लिखवाना",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0064": {
+  "answer": 0,
+  "answerText": "पिलाना",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0065": {
+  "answer": 3,
+  "answerText": "लिखवाना",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0066": {
+  "answer": 1,
+  "answerText": "पूर्वकालिक क्रिया",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0067": {
+  "answer": 2,
+  "answerText": "माँ ने धोबी से कपड़े धुलवाए।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0068": {
+  "answer": 3,
+  "answerText": "वह खाना खा चुका।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0069": {
+  "answer": 1,
+  "answerText": "शक्तिबोधक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0070": {
+  "answer": 2,
+  "answerText": "श्याम",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0071": {
+  "answer": 0,
+  "answerText": "निश्चित संख्यावाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0072": {
+  "answer": 3,
+  "answerText": "निश्चित परिमाणवाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0073": {
+  "answer": 0,
+  "answerText": "सार्वनामिक विशेषण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0074": {
+  "answer": 2,
+  "answerText": "प्रविशेषण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0075": {
+  "answer": 3,
+  "answerText": "मेरा घोड़ा काला है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0076": {
+  "answer": 0,
+  "answerText": "निम्नतर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0077": {
+  "answer": 3,
+  "answerText": "दस",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0078": {
+  "answer": 1,
+  "answerText": "कुछ छात्र मैदान में खेल रहे हैं।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0079": {
+  "answer": 2,
+  "answerText": "ऐसा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0080": {
+  "answer": 3,
+  "answerText": "आवृत्तिवाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0081": {
+  "answer": 2,
+  "answerText": "अभि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0082": {
+  "answer": 1,
+  "answerText": "बे",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0083": {
+  "answer": 3,
+  "answerText": "उर्दू (फ़ारसी)",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0084": {
+  "answer": 1,
+  "answerText": "सु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0085": {
+  "answer": 2,
+  "answerText": "अवगुण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0086": {
+  "answer": 0,
+  "answerText": "लापरवाह",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0087": {
+  "answer": 1,
+  "answerText": "अध",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0088": {
+  "answer": 0,
+  "answerText": "उन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0089": {
+  "answer": 3,
+  "answerText": "औ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0090": {
+  "answer": 1,
+  "answerText": "आस",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0091": {
+  "answer": 2,
+  "answerText": "आवट",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0092": {
+  "answer": 3,
+  "answerText": "पढ़ाई",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0093": {
+  "answer": 1,
+  "answerText": "गायक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0094": {
+  "answer": 0,
+  "answerText": "वर्ष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0095": {
+  "answer": 2,
+  "answerText": "आलु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0096": {
+  "answer": 1,
+  "answerText": "इत",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0097": {
+  "answer": 3,
+  "answerText": "अपमानित",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0098": {
+  "answer": 1,
+  "answerText": "प्रति + उप",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0099": {
+  "answer": 2,
+  "answerText": "प्रत्येक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VB-0100": {
+  "answer": 0,
+  "answerText": "भर",
+  "confidence": "high",
+  "note": ""
+ }
+}

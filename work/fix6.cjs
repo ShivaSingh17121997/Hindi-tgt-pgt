@@ -1,0 +1,4 @@
+const fs=require("fs");
+function edit(file,id,fn){const p="data/questions/hindi/"+file;const a=JSON.parse(fs.readFileSync(p,"utf8"));const q=a.find(x=>x.id===id);fn(q);fs.writeFileSync(p,JSON.stringify(a,null,1)+"\n");console.log("edited",id,JSON.stringify(q.options));}
+edit("gc-4.json","HIN-GC-0108",q=>{if(!q)throw 0;q.options[0]="'गीतगोविन्द' की रचना अवधी भाषा में हुई है।";q.solution.optionNotes[0]="सही (असत्य कथन): 'गीतगोविन्द' संस्कृत में रचा गया गीतिकाव्य है, अवधी में नहीं।";q.solution.concept="जयदेव (12वीं शती, लक्ष्मणसेन के आश्रित) का 'गीतगोविन्द' संस्कृत का गीतिकाव्य है — 12 सर्ग, राधा-कृष्ण का प्रेम। इसकी भाषा संस्कृत है।";delete q.solution.trap;});
+edit("va-1.json","HIN-VA-0027",q=>{q.options[0]="अधिकरण";q.solution.optionNotes[0]="अधिकरण के चिह्न में/पर हैं; यहाँ आधार का भाव नहीं।";q.solution.trap="कुछ पुस्तकें असमर्थता-सूचक 'से' को करण भी कहती हैं, इसलिए करण को विकल्पों में नहीं रखा गया।";});

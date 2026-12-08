@@ -1,0 +1,578 @@
+{
+ "HIN-RC-0001": {
+  "answer": 0,
+  "answerText": "निर्वेद",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0002": {
+  "answer": 3,
+  "answerText": "छठे",
+  "confidence": "high",
+  "note": "रस-सूत्र नाट्यशास्त्र अ.6"
+ },
+ "HIN-RC-0003": {
+  "answer": 2,
+  "answerText": "चित्रतुरगन्याय",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0004": {
+  "answer": 1,
+  "answerText": "भावकत्व और भोजकत्व",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0005": {
+  "answer": 1,
+  "answerText": "विश्वनाथ",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0006": {
+  "answer": 0,
+  "answerText": "आलम्बनत्व धर्म का",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0007": {
+  "answer": 3,
+  "answerText": "सात्त्विक अनुभाव",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0008": {
+  "answer": 2,
+  "answerText": "चिन्ता",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0009": {
+  "answer": 2,
+  "answerText": "स्वरभंग",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0010": {
+  "answer": 1,
+  "answerText": "शोक",
+  "confidence": "high",
+  "note": "शोक is a स्थायी भाव"
+ },
+ "HIN-RC-0011": {
+  "answer": 0,
+  "answerText": "रौद्र",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0012": {
+  "answer": 3,
+  "answerText": "संयोग शृंगार",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0013": {
+  "answer": 3,
+  "answerText": "साहित्यदर्पण",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0014": {
+  "answer": 2,
+  "answerText": "करुण",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0015": {
+  "answer": 1,
+  "answerText": "शिशु (बालक)",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0016": {
+  "answer": 0,
+  "answerText": "पद्माकर — काव्यनिर्णय",
+  "confidence": "high",
+  "note": "काव्यनिर्णय is Bhikharidas's; Padmakar wrote जगद्विनोद/पद्माभरण"
+ },
+ "HIN-RC-0017": {
+  "answer": 0,
+  "answerText": "विप्रलम्भ शृंगार",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0018": {
+  "answer": 3,
+  "answerText": "गिरिधर कविराय",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0019": {
+  "answer": 2,
+  "answerText": "छह",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0020": {
+  "answer": 1,
+  "answerText": "नाभादास",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0021": {
+  "answer": 1,
+  "answerText": "दुर्मिल",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0022": {
+  "answer": 0,
+  "answerText": "22",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0023": {
+  "answer": 3,
+  "answerText": "31",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0024": {
+  "answer": 2,
+  "answerText": "बरवै",
+  "confidence": "high",
+  "note": "बरवै: 12+7 matras both lines (वाम अंग शिव शोभित=12, शिवा उदार=7; सरद सुवारिद में जनु=12, सुरसरि धार=7)"
+ },
+ "HIN-RC-0025": {
+  "answer": 2,
+  "answerText": "जगण और तगण",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0026": {
+  "answer": 1,
+  "answerText": "16 और 12 पर",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0027": {
+  "answer": 0,
+  "answerText": "14 और 12 पर",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0028": {
+  "answer": 3,
+  "answerText": "गुरु और लघु",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0029": {
+  "answer": 3,
+  "answerText": "24",
+  "confidence": "high",
+  "note": "13+11=24 matras first line"
+ },
+ "HIN-RC-0030": {
+  "answer": 2,
+  "answerText": "4",
+  "confidence": "high",
+  "note": "उज्+ज्व+ल: उ(2 before conjunct)+ज्व1+ल1=4"
+ },
+ "HIN-RC-0031": {
+  "answer": 1,
+  "answerText": "दो नगण, एक मगण और दो यगण",
+  "confidence": "high",
+  "note": "मालिनी ननमयय, 15 वर्ण"
+ },
+ "HIN-RC-0032": {
+  "answer": 0,
+  "answerText": "मगण, भगण, नगण, दो तगण और दो गुरु",
+  "confidence": "high",
+  "note": "मन्दाक्रान्ता म भ न त त ग ग, 17 वर्ण"
+ },
+ "HIN-RC-0033": {
+  "answer": 0,
+  "answerText": "भुजंगप्रयात",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0034": {
+  "answer": 3,
+  "answerText": "19",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0035": {
+  "answer": 2,
+  "answerText": "गति",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0036": {
+  "answer": 1,
+  "answerText": "यमक",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0037": {
+  "answer": 1,
+  "answerText": "श्लेष",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0038": {
+  "answer": 1,
+  "answerText": "छेकानुप्रास",
+  "confidence": "low",
+  "note": "छेकानुप्रास chosen (सीद/सीद, स-द क्रम की आवृत्ति); some books call this line वृत्त्यनुप्रास (not an option); web search found nothing; unverified."
+ },
+ "HIN-RC-0039": {
+  "answer": 3,
+  "answerText": "वृत्त्यनुप्रास",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0040": {
+  "answer": 2,
+  "answerText": "अभंग श्लेष और सभंग श्लेष",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0041": {
+  "answer": 2,
+  "answerText": "शब्द और अर्थ वही रहते हैं, केवल अन्वय (तात्पर्य) बदल जाता है",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0042": {
+  "answer": 1,
+  "answerText": "पर्वत और महल",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0043": {
+  "answer": 0,
+  "answerText": "वर्णों (व्यंजनों) की",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0044": {
+  "answer": 3,
+  "answerText": "शब्द के अनेक अर्थों के आधार पर",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0045": {
+  "answer": 3,
+  "answerText": "पुनरुक्तिप्रकाश",
+  "confidence": "low",
+  "note": "पुनरुक्तिप्रकाश (same word, same sense, emphasis); वीप्सा arguable but needs भावावेग."
+ },
+ "HIN-RC-0046": {
+  "answer": 2,
+  "answerText": "भ्रान्तिमान",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0047": {
+  "answer": 1,
+  "answerText": "उपमेय का निषेध करके उसमें उपमान की स्थापना करना",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0048": {
+  "answer": 0,
+  "answerText": "विशेषोक्ति",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0049": {
+  "answer": 0,
+  "answerText": "असंगति",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0050": {
+  "answer": 3,
+  "answerText": "मानवीकरण",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0051": {
+  "answer": 2,
+  "answerText": "अनन्वय",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0052": {
+  "answer": 1,
+  "answerText": "लुप्तोपमा",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0053": {
+  "answer": 1,
+  "answerText": "उत्प्रेक्षा",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0054": {
+  "answer": 0,
+  "answerText": "चारों",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0055": {
+  "answer": 3,
+  "answerText": "अतिशयोक्ति",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0056": {
+  "answer": 2,
+  "answerText": "अर्थान्तरन्यास",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0057": {
+  "answer": 2,
+  "answerText": "अप्पय दीक्षित",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0058": {
+  "answer": 1,
+  "answerText": "जसवन्त सिंह",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0059": {
+  "answer": 0,
+  "answerText": "ललितललाम — देव",
+  "confidence": "high",
+  "note": "ललितललाम is Matiram's, not Dev's"
+ },
+ "HIN-RC-0060": {
+  "answer": 3,
+  "answerText": "भ्रान्तिमान में एक वस्तु को भ्रमवश निश्चयपूर्वक दूसरी समझ लिया जाता है, सन्देह में निश्चय नहीं हो पाता",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0061": {
+  "answer": 3,
+  "answerText": "उपमेयोपमा",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0062": {
+  "answer": 2,
+  "answerText": "कालिदास",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0063": {
+  "answer": 1,
+  "answerText": "क-2, ख-1, ग-3",
+  "confidence": "high",
+  "note": "Mammata: माधुर्य-उपनागरिका, ओज-परुषा, प्रसाद-कोमला"
+ },
+ "HIN-RC-0064": {
+  "answer": 0,
+  "answerText": "आनन्दवर्धन",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0065": {
+  "answer": 0,
+  "answerText": "ओज",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0066": {
+  "answer": 3,
+  "answerText": "तीन",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0067": {
+  "answer": 2,
+  "answerText": "शब्दगुण और अर्थगुण",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0068": {
+  "answer": 1,
+  "answerText": "प्रसाद",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0069": {
+  "answer": 1,
+  "answerText": "पदों की सघन (गुँथी हुई) रचना",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0070": {
+  "answer": 0,
+  "answerText": "माधुर्य, ओज और प्रसाद में",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0071": {
+  "answer": 3,
+  "answerText": "अलंकार",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0072": {
+  "answer": 2,
+  "answerText": "दस",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0073": {
+  "answer": 2,
+  "answerText": "पुनरुक्ति",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0074": {
+  "answer": 1,
+  "answerText": "न्यूनपदत्व",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0075": {
+  "answer": 0,
+  "answerText": "च्युतसंस्कृति",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0076": {
+  "answer": 3,
+  "answerText": "विद्याविरुद्ध",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0077": {
+  "answer": 3,
+  "answerText": "अनित्य दोष",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0078": {
+  "answer": 2,
+  "answerText": "अप्रयुक्त",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0079": {
+  "answer": 1,
+  "answerText": "अधिकपदत्व",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0080": {
+  "answer": 0,
+  "answerText": "आनन्दवर्धन",
+  "confidence": "high",
+  "note": "ध्वन्यालोक 3.14 (Anandavardhana); Kshemendra only quotes it in औचित्यविचारचर्चा - 'originally whose' answer is Anandavardhana"
+ },
+ "HIN-RC-0081": {
+  "answer": 0,
+  "answerText": "लक्षक",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0082": {
+  "answer": 3,
+  "answerText": "रूढ़ा और प्रयोजनवती",
+  "confidence": "high",
+  "note": "Option 0 gauni/shuddha are sub-types of प्रयोजनवती (answer to Q83)"
+ },
+ "HIN-RC-0083": {
+  "answer": 2,
+  "answerText": "गौणी और शुद्धा",
+  "confidence": "high",
+  "note": "गौणी और शुद्धा"
+ },
+ "HIN-RC-0084": {
+  "answer": 1,
+  "answerText": "आधार-आधेय",
+  "confidence": "low",
+  "note": "आधार-आधेय (गाँव=आधार, लोग=आधेय); सामीप्य/तात्स्थ्य also arguable."
+ },
+ "HIN-RC-0085": {
+  "answer": 1,
+  "answerText": "शाब्दी व्यंजना",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0086": {
+  "answer": 0,
+  "answerText": "छन्द",
+  "confidence": "high",
+  "note": "छन्द not in the नियामक कारिका; stem lists संयोग as example yet option 'संयोग' is also included - answer still unique"
+ },
+ "HIN-RC-0087": {
+  "answer": 3,
+  "answerText": "तीन",
+  "confidence": "low",
+  "note": "Mammata: अभिधा, लक्षणा, व्यंजना = three; तात्पर्य sometimes counted as 4th by others."
+ },
+ "HIN-RC-0088": {
+  "answer": 2,
+  "answerText": "अलंकार",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0089": {
+  "answer": 2,
+  "answerText": "अजहत्स्वार्था",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0090": {
+  "answer": 1,
+  "answerText": "आनन्दवर्धन",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0091": {
+  "answer": 0,
+  "answerText": "अभिनवगुप्त",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0092": {
+  "answer": 3,
+  "answerText": "दस",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0093": {
+  "answer": 3,
+  "answerText": "कारयित्री और भावयित्री",
+  "confidence": "low",
+  "note": "कारयित्री-भावयित्री is Rajashekhara's two-fold; but भावयित्री belongs to the reader, so 'कवि की प्रतिभा' wording is loose; सहजा/आहार्या are sub-types of कारयित्री (three with औपदेशिकी)."
+ },
+ "HIN-RC-0094": {
+  "answer": 2,
+  "answerText": "तत्काल परम आनन्द की प्राप्ति",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0095": {
+  "answer": 1,
+  "answerText": "रुय्यक (रुचक)",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ },
+ "HIN-RC-0096": {
+  "answer": 0,
+  "answerText": "चम्पू",
+  "confidence": "high",
+  "note": "standard textbook fact"
+ }
+}

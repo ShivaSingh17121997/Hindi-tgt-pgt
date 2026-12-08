@@ -1,0 +1,662 @@
+{
+ "HIN-VA-0001": {
+  "answer": 2,
+  "answerText": "दर्शन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0002": {
+  "answer": 1,
+  "answerText": "दूध",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0003": {
+  "answer": 0,
+  "answerText": "लताएँ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0004": {
+  "answer": 3,
+  "answerText": "चिड़ियाँ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0005": {
+  "answer": 3,
+  "answerText": "रीतियाँ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0006": {
+  "answer": 3,
+  "answerText": "गुरुजी कक्षा में पढ़ा रहे हैं।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0007": {
+  "answer": 1,
+  "answerText": "लड़कियाँ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0008": {
+  "answer": 1,
+  "answerText": "राजा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0009": {
+  "answer": 0,
+  "answerText": "'जनता' शब्द सदैव बहुवचन में प्रयुक्त होता है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0010": {
+  "answer": 2,
+  "answerText": "घायल सैनिक का प्राण निकल गया।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0011": {
+  "answer": 1,
+  "answerText": "अपादान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0012": {
+  "answer": 2,
+  "answerText": "सम्बन्ध",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0013": {
+  "answer": 0,
+  "answerText": "आठ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0014": {
+  "answer": 1,
+  "answerText": "क-3, ख-4, ग-2, घ-1",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0015": {
+  "answer": 2,
+  "answerText": "अधिकरण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0016": {
+  "answer": 3,
+  "answerText": "सम्बोधन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0017": {
+  "answer": 1,
+  "answerText": "कर्ता",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0018": {
+  "answer": 0,
+  "answerText": "सम्प्रदान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0019": {
+  "answer": 3,
+  "answerText": "वह चाकू से फल काटता है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0020": {
+  "answer": 1,
+  "answerText": "राजा ने ब्राह्मण को गाय दी।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0021": {
+  "answer": 3,
+  "answerText": "कर्म",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0022": {
+  "answer": 2,
+  "answerText": "भूतकाल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0023": {
+  "answer": 1,
+  "answerText": "अपादान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0024": {
+  "answer": 3,
+  "answerText": "अपादान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0025": {
+  "answer": 2,
+  "answerText": "अपादान कारक का चिह्न 'के लिए' है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0026": {
+  "answer": 0,
+  "answerText": "ये संज्ञा या सर्वनाम के बाद आते हैं",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0027": {
+  "answer": 0,
+  "answerText": "करण",
+  "confidence": "low",
+  "note": "करण कारक (असमर्थता) मानक; कर्ता भी कुछ बताते हैं"
+ },
+ "HIN-VA-0028": {
+  "answer": 1,
+  "answerText": "सम्बन्ध",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0029": {
+  "answer": 1,
+  "answerText": "अपादान",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0030": {
+  "answer": 2,
+  "answerText": "अधिकरण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0031": {
+  "answer": 1,
+  "answerText": "भाववाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0032": {
+  "answer": 2,
+  "answerText": "सुन्दर",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0033": {
+  "answer": 3,
+  "answerText": "हिमालय",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0034": {
+  "answer": 0,
+  "answerText": "छह",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0035": {
+  "answer": 0,
+  "answerText": "अनिश्चयवाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0036": {
+  "answer": 3,
+  "answerText": "उत्तम पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0037": {
+  "answer": 2,
+  "answerText": "बालक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0038": {
+  "answer": 0,
+  "answerText": "लिखावट",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0039": {
+  "answer": 2,
+  "answerText": "सर्वनाम",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0040": {
+  "answer": 0,
+  "answerText": "सम्बन्धवाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0041": {
+  "answer": 1,
+  "answerText": "जातिवाचक संज्ञा का व्यक्तिवाचक के रूप में",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0042": {
+  "answer": 2,
+  "answerText": "व्यक्तिवाचक संज्ञा का जातिवाचक के रूप में",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0043": {
+  "answer": 0,
+  "answerText": "निजवाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0044": {
+  "answer": 2,
+  "answerText": "प्रश्नवाचक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0045": {
+  "answer": 3,
+  "answerText": "सार्वनामिक (संकेतवाचक) विशेषण",
+  "confidence": "low",
+  "note": "यह पुस्तक में 'यह' संज्ञा के साथ आने से सार्वनामिक विशेषण; पर निश्चयवाचक सर्वनाम भी कुछ पुस्तकों में दिया जाता है"
+ },
+ "HIN-VA-0046": {
+  "answer": 1,
+  "answerText": "मध्यम पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0047": {
+  "answer": 3,
+  "answerText": "क-3, ख-4, ग-1, घ-2",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0048": {
+  "answer": 1,
+  "answerText": "काल",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0049": {
+  "answer": 2,
+  "answerText": "घोड़ा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0050": {
+  "answer": 1,
+  "answerText": "ग्यारह",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0051": {
+  "answer": 0,
+  "answerText": "गुण",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0052": {
+  "answer": 2,
+  "answerText": "इति + आदि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0053": {
+  "answer": 3,
+  "answerText": "व्यंजन सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0054": {
+  "answer": 0,
+  "answerText": "मनः + रथ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0055": {
+  "answer": 2,
+  "answerText": "दीर्घ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0056": {
+  "answer": 3,
+  "answerText": "रवि + इन्द्र",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0057": {
+  "answer": 1,
+  "answerText": "तीन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0058": {
+  "answer": 0,
+  "answerText": "महा + उत्सव",
+  "confidence": "low",
+  "note": "महा+उत्सव मानक; मह+उत्सव भी ध्वनि-नियम से सम्भव पर अमानक"
+ },
+ "HIN-VA-0059": {
+  "answer": 2,
+  "answerText": "विसर्ग",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0060": {
+  "answer": 3,
+  "answerText": "सदा + एव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0061": {
+  "answer": 0,
+  "answerText": "वृद्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0062": {
+  "answer": 1,
+  "answerText": "सु + आगत",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0063": {
+  "answer": 2,
+  "answerText": "पो + अन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0064": {
+  "answer": 3,
+  "answerText": "अयादि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0065": {
+  "answer": 1,
+  "answerText": "उत् + लास",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0066": {
+  "answer": 0,
+  "answerText": "सत् + चरित्र",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0067": {
+  "answer": 0,
+  "answerText": "दुः + जन",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0068": {
+  "answer": 2,
+  "answerText": "नमः + ते",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0069": {
+  "answer": 3,
+  "answerText": "विसर्ग सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0070": {
+  "answer": 0,
+  "answerText": "सप्त + ऋषि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0071": {
+  "answer": 2,
+  "answerText": "अत्यधिक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0072": {
+  "answer": 1,
+  "answerText": "गणेश — गण + एश",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0073": {
+  "answer": 2,
+  "answerText": "जगत् + ईश",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0074": {
+  "answer": 0,
+  "answerText": "क-2, ख-1, ग-4, घ-3",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0075": {
+  "answer": 2,
+  "answerText": "भौ + उक",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0076": {
+  "answer": 3,
+  "answerText": "गो + एषणा",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0077": {
+  "answer": 1,
+  "answerText": "निः + रस",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0078": {
+  "answer": 1,
+  "answerText": "षट् + थ",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0079": {
+  "answer": 3,
+  "answerText": "परि + छेद",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0080": {
+  "answer": 1,
+  "answerText": "विसर्ग सन्धि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0081": {
+  "answer": 0,
+  "answerText": "अव्ययीभाव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0082": {
+  "answer": 2,
+  "answerText": "सम्बन्ध तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0083": {
+  "answer": 1,
+  "answerText": "द्वन्द्व",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0084": {
+  "answer": 3,
+  "answerText": "कर्मधारय",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0085": {
+  "answer": 0,
+  "answerText": "द्विगु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0086": {
+  "answer": 1,
+  "answerText": "समास-विग्रह",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0087": {
+  "answer": 2,
+  "answerText": "करण तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0088": {
+  "answer": 3,
+  "answerText": "नञ् तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0089": {
+  "answer": 1,
+  "answerText": "रसोई के लिए घर — सम्प्रदान तत्पुरुष",
+  "confidence": "low",
+  "note": "रसोईघर = रसोई के लिए घर (सम्प्रदान) मानक; 'रसोई का घर' (सम्बन्ध) भी बचाव-योग्य"
+ },
+ "HIN-VA-0090": {
+  "answer": 3,
+  "answerText": "चक्र है पाणि में जिसके अर्थात् विष्णु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0091": {
+  "answer": 0,
+  "answerText": "अधिकरण तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0092": {
+  "answer": 2,
+  "answerText": "अपादान तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0093": {
+  "answer": 2,
+  "answerText": "स्वर्ग को प्राप्त — कर्म तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0094": {
+  "answer": 3,
+  "answerText": "कर्मधारय",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0095": {
+  "answer": 3,
+  "answerText": "अव्ययीभाव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0096": {
+  "answer": 1,
+  "answerText": "द्विगु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0097": {
+  "answer": 2,
+  "answerText": "बहुव्रीहि में पूर्वपद प्रधान होता है।",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0098": {
+  "answer": 1,
+  "answerText": "क-2, ख-4, ग-1, घ-3",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0099": {
+  "answer": 0,
+  "answerText": "बहुव्रीहि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0100": {
+  "answer": 3,
+  "answerText": "नीलाम्बर — द्विगु",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0101": {
+  "answer": 1,
+  "answerText": "विद्या रूपी धन — कर्मधारय",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0102": {
+  "answer": 2,
+  "answerText": "द्वन्द्व",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0103": {
+  "answer": 0,
+  "answerText": "शक्ति के अनुसार",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0104": {
+  "answer": 1,
+  "answerText": "अव्ययीभाव",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0105": {
+  "answer": 2,
+  "answerText": "मन से गढ़ा हुआ — करण तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0106": {
+  "answer": 0,
+  "answerText": "कर्मधारय",
+  "confidence": "low",
+  "note": "कुपुत्र = कुत्सित पुत्र कर्मधारय (मानक); कुछ पुस्तकें 'कु' को नञ्-जैसा मानकर नञ् तत्पुरुष भी कहती हैं"
+ },
+ "HIN-VA-0107": {
+  "answer": 3,
+  "answerText": "बहुव्रीहि",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0108": {
+  "answer": 3,
+  "answerText": "आप पर बीती — अधिकरण तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0109": {
+  "answer": 1,
+  "answerText": "कर्मधारय",
+  "confidence": "high",
+  "note": ""
+ },
+ "HIN-VA-0110": {
+  "answer": 2,
+  "answerText": "अपादान तत्पुरुष",
+  "confidence": "high",
+  "note": ""
+ }
+}
